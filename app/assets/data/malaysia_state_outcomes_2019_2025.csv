@@ -1,0 +1,1002 @@
+state,year,indicator,value,unit,source,note
+Johor,2020,crime_assault_per_100k,34.52,"reported cases per 100,000 people","PDRM via data.gov.my crime_district (district=All, type=all)","Reported index crimes, not all crime."
+Johor,2021,crime_assault_per_100k,23.01,"reported cases per 100,000 people","PDRM via data.gov.my crime_district (district=All, type=all)","Reported index crimes, not all crime."
+Johor,2022,crime_assault_per_100k,24.15,"reported cases per 100,000 people","PDRM via data.gov.my crime_district (district=All, type=all)","Reported index crimes, not all crime."
+Johor,2023,crime_assault_per_100k,29.94,"reported cases per 100,000 people","PDRM via data.gov.my crime_district (district=All, type=all)","Reported index crimes, not all crime."
+Johor,2020,crime_property_per_100k,148.79,"reported cases per 100,000 people","PDRM via data.gov.my crime_district (district=All, type=all)","Reported index crimes, not all crime."
+Johor,2021,crime_property_per_100k,85.57,"reported cases per 100,000 people","PDRM via data.gov.my crime_district (district=All, type=all)","Reported index crimes, not all crime."
+Johor,2022,crime_property_per_100k,86.61,"reported cases per 100,000 people","PDRM via data.gov.my crime_district (district=All, type=all)","Reported index crimes, not all crime."
+Johor,2023,crime_property_per_100k,100.03,"reported cases per 100,000 people","PDRM via data.gov.my crime_district (district=All, type=all)","Reported index crimes, not all crime."
+Johor,2020,doctors_per_10k,12.28,"per 10,000 people",MOH via data.gov.my healthcare_staff,"Public-sector doctors (MOH data); private-sector doctors are not counted, so states with many private hospitals (e.g. Selangor, Pulau Pinang, Johor) look lower than they are."
+Johor,2021,doctors_per_10k,12.36,"per 10,000 people",MOH via data.gov.my healthcare_staff,"Public-sector doctors (MOH data); private-sector doctors are not counted, so states with many private hospitals (e.g. Selangor, Pulau Pinang, Johor) look lower than they are."
+Johor,2022,doctors_per_10k,12.47,"per 10,000 people",MOH via data.gov.my healthcare_staff,"Public-sector doctors (MOH data); private-sector doctors are not counted, so states with many private hospitals (e.g. Selangor, Pulau Pinang, Johor) look lower than they are."
+Johor,2019,gini_coefficient,0.37,0-1 (higher = more unequal),DOSM Household Income survey (data.gov.my hh_inequality_state),
+Johor,2022,gini_coefficient,0.37,0-1 (higher = more unequal),DOSM Household Income survey (data.gov.my hh_inequality_state),
+Johor,2024,gini_coefficient,0.35,0-1 (higher = more unequal),DOSM Household Income survey (data.gov.my hh_inequality_state),
+Johor,2019,hh_income_median_rm_month,6427.0,RM per month,"DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Johor,2020,hh_income_median_rm_month,5690.0,RM per month,"DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Johor,2022,hh_income_median_rm_month,6879.0,RM per month,"DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Johor,2024,hh_income_median_rm_month,7712.0,RM per month,"DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Johor,2020,hospital_beds_per_10k,13.14,"per 10,000 people","MOH via data.gov.my hospital_beds (district=All Districts, type=all)","Public-sector beds (MOH hospitals, other government hospitals and special institutions); private hospitals not included."
+Johor,2021,hospital_beds_per_10k,13.13,"per 10,000 people","MOH via data.gov.my hospital_beds (district=All Districts, type=all)","Public-sector beds (MOH hospitals, other government hospitals and special institutions); private hospitals not included."
+Johor,2022,hospital_beds_per_10k,13.49,"per 10,000 people","MOH via data.gov.my hospital_beds (district=All Districts, type=all)","Public-sector beds (MOH hospitals, other government hospitals and special institutions); private hospitals not included."
+Johor,2023,hospital_beds_per_10k,13.25,"per 10,000 people","MOH via data.gov.my hospital_beds (district=All Districts, type=all)","Public-sector beds (MOH hospitals, other government hospitals and special institutions); private hospitals not included."
+Johor,2024,hospital_beds_per_10k,13.02,"per 10,000 people","MOH via data.gov.my hospital_beds (district=All Districts, type=all)","Public-sector beds (MOH hospitals, other government hospitals and special institutions); private hospitals not included."
+Johor,2019,households_electricity_pct,100.0,% of households,DOSM Household Income & Basic Amenities survey (data.gov.my hh_access_amenities),
+Johor,2022,households_electricity_pct,100.0,% of households,DOSM Household Income & Basic Amenities survey (data.gov.my hh_access_amenities),
+Johor,2024,households_electricity_pct,100.0,% of households,DOSM Household Income & Basic Amenities survey (data.gov.my hh_access_amenities),
+Johor,2019,households_piped_water_pct,99.9,% of households,DOSM Household Income & Basic Amenities survey (data.gov.my hh_access_amenities),
+Johor,2022,households_piped_water_pct,99.6,% of households,DOSM Household Income & Basic Amenities survey (data.gov.my hh_access_amenities),
+Johor,2024,households_piped_water_pct,99.8,% of households,DOSM Household Income & Basic Amenities survey (data.gov.my hh_access_amenities),
+Johor,2019,households_sanitation_pct,99.9,% of households,DOSM Household Income & Basic Amenities survey (data.gov.my hh_access_amenities),
+Johor,2022,households_sanitation_pct,100.0,% of households,DOSM Household Income & Basic Amenities survey (data.gov.my hh_access_amenities),
+Johor,2024,households_sanitation_pct,100.0,% of households,DOSM Household Income & Basic Amenities survey (data.gov.my hh_access_amenities),
+Johor,2019,labour_force_participation,70.3,% of working-age population,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Johor,2020,labour_force_participation,70.7,% of working-age population,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Johor,2021,labour_force_participation,70.5,% of working-age population,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Johor,2022,labour_force_participation,71.1,% of working-age population,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Johor,2023,labour_force_participation,71.3,% of working-age population,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Johor,2024,labour_force_participation,71.6,% of working-age population,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Johor,2025,labour_force_participation,72.0,% of working-age population,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Johor,2019,life_expectancy,74.4,years at birth,"DOSM Abridged Life Tables (data.gov.my life_expectancy_state, sex=both)",
+Johor,2020,life_expectancy,74.3,years at birth,"DOSM Abridged Life Tables (data.gov.my life_expectancy_state, sex=both)",
+Johor,2021,life_expectancy,73.6,years at birth,"DOSM Abridged Life Tables (data.gov.my life_expectancy_state, sex=both)",
+Johor,2022,life_expectancy,73.5,years at birth,"DOSM Abridged Life Tables (data.gov.my life_expectancy_state, sex=both)",
+Johor,2023,life_expectancy,73.7,years at birth,"DOSM Abridged Life Tables (data.gov.my life_expectancy_state, sex=both)",
+Johor,2024,life_expectancy,74.4,years at birth,"DOSM Abridged Life Tables (data.gov.my life_expectancy_state, sex=both)",
+Johor,2025,life_expectancy,74.6,years at birth,"DOSM Abridged Life Tables (data.gov.my life_expectancy_state, sex=both)",
+Johor,2019,poverty_absolute_pct,3.9,% of households,"DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Johor,2020,poverty_absolute_pct,5.9,% of households,"DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Johor,2022,poverty_absolute_pct,4.6,% of households,"DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Johor,2024,poverty_absolute_pct,2.5,% of households,"DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Johor,2020,real_gdp_per_capita_rm,31940.93,"RM per person, 2015 prices","DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Johor,2021,real_gdp_per_capita_rm,32647.51,"RM per person, 2015 prices","DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Johor,2022,real_gdp_per_capita_rm,35342.38,"RM per person, 2015 prices","DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Johor,2023,real_gdp_per_capita_rm,36262.83,"RM per person, 2015 prices","DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Johor,2024,real_gdp_per_capita_rm,37842.53,"RM per person, 2015 prices","DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Johor,2025,real_gdp_per_capita_rm,40662.09,"RM per person, 2015 prices","DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Johor,2019,students_per_teacher,11.54,students per teacher (government schools),"MOE via data.gov.my enrolment_school_district and teachers_district (primary + secondary, sex=both)",
+Johor,2020,students_per_teacher,11.59,students per teacher (government schools),"MOE via data.gov.my enrolment_school_district and teachers_district (primary + secondary, sex=both)",
+Johor,2021,students_per_teacher,11.83,students per teacher (government schools),"MOE via data.gov.my enrolment_school_district and teachers_district (primary + secondary, sex=both)",
+Johor,2022,students_per_teacher,11.85,students per teacher (government schools),"MOE via data.gov.my enrolment_school_district and teachers_district (primary + secondary, sex=both)",
+Johor,2023,students_per_teacher,11.99,students per teacher (government schools),"MOE via data.gov.my enrolment_school_district and teachers_district (primary + secondary, sex=both)",
+Johor,2024,students_per_teacher,11.87,students per teacher (government schools),"MOE via data.gov.my enrolment_school_district and teachers_district (primary + secondary, sex=both)",
+Johor,2025,students_per_teacher,11.89,students per teacher (government schools),"MOE via data.gov.my enrolment_school_district and teachers_district (primary + secondary, sex=both)",
+Johor,2019,unemployment_rate,2.7,% of labour force,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Johor,2020,unemployment_rate,3.5,% of labour force,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Johor,2021,unemployment_rate,3.7,% of labour force,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Johor,2022,unemployment_rate,3.2,% of labour force,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Johor,2023,unemployment_rate,2.6,% of labour force,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Johor,2024,unemployment_rate,2.3,% of labour force,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Johor,2025,unemployment_rate,2.3,% of labour force,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Johor,2019,upper_secondary_completion,98.0,% (can exceed 100),"MOE school completion rate (data.gov.my completion_school_state, sex=both)",Completion rate as published; it can exceed 100% when students finish outside the expected age cohort or move between states.
+Johor,2020,upper_secondary_completion,89.2,% (can exceed 100),"MOE school completion rate (data.gov.my completion_school_state, sex=both)",Completion rate as published; it can exceed 100% when students finish outside the expected age cohort or move between states.
+Johor,2021,upper_secondary_completion,97.0,% (can exceed 100),"MOE school completion rate (data.gov.my completion_school_state, sex=both)",Completion rate as published; it can exceed 100% when students finish outside the expected age cohort or move between states.
+Johor,2022,upper_secondary_completion,98.1,% (can exceed 100),"MOE school completion rate (data.gov.my completion_school_state, sex=both)",Completion rate as published; it can exceed 100% when students finish outside the expected age cohort or move between states.
+Johor,2023,upper_secondary_completion,97.6,% (can exceed 100),"MOE school completion rate (data.gov.my completion_school_state, sex=both)",Completion rate as published; it can exceed 100% when students finish outside the expected age cohort or move between states.
+Johor,2024,upper_secondary_completion,98.0,% (can exceed 100),"MOE school completion rate (data.gov.my completion_school_state, sex=both)",Completion rate as published; it can exceed 100% when students finish outside the expected age cohort or move between states.
+Johor,2025,upper_secondary_completion,98.2,% (can exceed 100),"MOE school completion rate (data.gov.my completion_school_state, sex=both)",Completion rate as published; it can exceed 100% when students finish outside the expected age cohort or move between states.
+Kedah,2020,crime_assault_per_100k,31.62,"reported cases per 100,000 people","PDRM via data.gov.my crime_district (district=All, type=all)","Reported index crimes, not all crime."
+Kedah,2021,crime_assault_per_100k,34.11,"reported cases per 100,000 people","PDRM via data.gov.my crime_district (district=All, type=all)","Reported index crimes, not all crime."
+Kedah,2022,crime_assault_per_100k,41.28,"reported cases per 100,000 people","PDRM via data.gov.my crime_district (district=All, type=all)","Reported index crimes, not all crime."
+Kedah,2023,crime_assault_per_100k,32.91,"reported cases per 100,000 people","PDRM via data.gov.my crime_district (district=All, type=all)","Reported index crimes, not all crime."
+Kedah,2020,crime_property_per_100k,162.19,"reported cases per 100,000 people","PDRM via data.gov.my crime_district (district=All, type=all)","Reported index crimes, not all crime."
+Kedah,2021,crime_property_per_100k,142.54,"reported cases per 100,000 people","PDRM via data.gov.my crime_district (district=All, type=all)","Reported index crimes, not all crime."
+Kedah,2022,crime_property_per_100k,173.73,"reported cases per 100,000 people","PDRM via data.gov.my crime_district (district=All, type=all)","Reported index crimes, not all crime."
+Kedah,2023,crime_property_per_100k,175.86,"reported cases per 100,000 people","PDRM via data.gov.my crime_district (district=All, type=all)","Reported index crimes, not all crime."
+Kedah,2020,doctors_per_10k,15.86,"per 10,000 people",MOH via data.gov.my healthcare_staff,"Public-sector doctors (MOH data); private-sector doctors are not counted, so states with many private hospitals (e.g. Selangor, Pulau Pinang, Johor) look lower than they are."
+Kedah,2021,doctors_per_10k,15.82,"per 10,000 people",MOH via data.gov.my healthcare_staff,"Public-sector doctors (MOH data); private-sector doctors are not counted, so states with many private hospitals (e.g. Selangor, Pulau Pinang, Johor) look lower than they are."
+Kedah,2022,doctors_per_10k,14.7,"per 10,000 people",MOH via data.gov.my healthcare_staff,"Public-sector doctors (MOH data); private-sector doctors are not counted, so states with many private hospitals (e.g. Selangor, Pulau Pinang, Johor) look lower than they are."
+Kedah,2019,gini_coefficient,0.35,0-1 (higher = more unequal),DOSM Household Income survey (data.gov.my hh_inequality_state),
+Kedah,2022,gini_coefficient,0.36,0-1 (higher = more unequal),DOSM Household Income survey (data.gov.my hh_inequality_state),
+Kedah,2024,gini_coefficient,0.33,0-1 (higher = more unequal),DOSM Household Income survey (data.gov.my hh_inequality_state),
+Kedah,2019,hh_income_median_rm_month,4325.0,RM per month,"DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Kedah,2020,hh_income_median_rm_month,3829.0,RM per month,"DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Kedah,2022,hh_income_median_rm_month,4402.0,RM per month,"DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Kedah,2024,hh_income_median_rm_month,4895.0,RM per month,"DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Kedah,2020,hospital_beds_per_10k,12.68,"per 10,000 people","MOH via data.gov.my hospital_beds (district=All Districts, type=all)","Public-sector beds (MOH hospitals, other government hospitals and special institutions); private hospitals not included."
+Kedah,2021,hospital_beds_per_10k,12.8,"per 10,000 people","MOH via data.gov.my hospital_beds (district=All Districts, type=all)","Public-sector beds (MOH hospitals, other government hospitals and special institutions); private hospitals not included."
+Kedah,2022,hospital_beds_per_10k,12.77,"per 10,000 people","MOH via data.gov.my hospital_beds (district=All Districts, type=all)","Public-sector beds (MOH hospitals, other government hospitals and special institutions); private hospitals not included."
+Kedah,2023,hospital_beds_per_10k,13.31,"per 10,000 people","MOH via data.gov.my hospital_beds (district=All Districts, type=all)","Public-sector beds (MOH hospitals, other government hospitals and special institutions); private hospitals not included."
+Kedah,2024,hospital_beds_per_10k,13.17,"per 10,000 people","MOH via data.gov.my hospital_beds (district=All Districts, type=all)","Public-sector beds (MOH hospitals, other government hospitals and special institutions); private hospitals not included."
+Kedah,2019,households_electricity_pct,100.0,% of households,DOSM Household Income & Basic Amenities survey (data.gov.my hh_access_amenities),
+Kedah,2022,households_electricity_pct,100.0,% of households,DOSM Household Income & Basic Amenities survey (data.gov.my hh_access_amenities),
+Kedah,2024,households_electricity_pct,100.0,% of households,DOSM Household Income & Basic Amenities survey (data.gov.my hh_access_amenities),
+Kedah,2019,households_piped_water_pct,99.5,% of households,DOSM Household Income & Basic Amenities survey (data.gov.my hh_access_amenities),
+Kedah,2022,households_piped_water_pct,99.6,% of households,DOSM Household Income & Basic Amenities survey (data.gov.my hh_access_amenities),
+Kedah,2024,households_piped_water_pct,99.6,% of households,DOSM Household Income & Basic Amenities survey (data.gov.my hh_access_amenities),
+Kedah,2019,households_sanitation_pct,100.0,% of households,DOSM Household Income & Basic Amenities survey (data.gov.my hh_access_amenities),
+Kedah,2022,households_sanitation_pct,100.0,% of households,DOSM Household Income & Basic Amenities survey (data.gov.my hh_access_amenities),
+Kedah,2024,households_sanitation_pct,100.0,% of households,DOSM Household Income & Basic Amenities survey (data.gov.my hh_access_amenities),
+Kedah,2019,labour_force_participation,63.3,% of working-age population,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Kedah,2020,labour_force_participation,63.5,% of working-age population,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Kedah,2021,labour_force_participation,63.7,% of working-age population,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Kedah,2022,labour_force_participation,64.2,% of working-age population,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Kedah,2023,labour_force_participation,65.3,% of working-age population,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Kedah,2024,labour_force_participation,66.0,% of working-age population,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Kedah,2025,labour_force_participation,66.0,% of working-age population,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Kedah,2019,life_expectancy,73.4,years at birth,"DOSM Abridged Life Tables (data.gov.my life_expectancy_state, sex=both)",
+Kedah,2020,life_expectancy,73.1,years at birth,"DOSM Abridged Life Tables (data.gov.my life_expectancy_state, sex=both)",
+Kedah,2021,life_expectancy,72.2,years at birth,"DOSM Abridged Life Tables (data.gov.my life_expectancy_state, sex=both)",
+Kedah,2022,life_expectancy,71.7,years at birth,"DOSM Abridged Life Tables (data.gov.my life_expectancy_state, sex=both)",
+Kedah,2023,life_expectancy,71.7,years at birth,"DOSM Abridged Life Tables (data.gov.my life_expectancy_state, sex=both)",
+Kedah,2024,life_expectancy,72.7,years at birth,"DOSM Abridged Life Tables (data.gov.my life_expectancy_state, sex=both)",
+Kedah,2025,life_expectancy,72.9,years at birth,"DOSM Abridged Life Tables (data.gov.my life_expectancy_state, sex=both)",
+Kedah,2019,poverty_absolute_pct,8.8,% of households,"DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Kedah,2020,poverty_absolute_pct,12.7,% of households,"DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Kedah,2022,poverty_absolute_pct,9.0,% of households,"DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Kedah,2024,poverty_absolute_pct,8.4,% of households,"DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Kedah,2020,real_gdp_per_capita_rm,21601.98,"RM per person, 2015 prices","DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Kedah,2021,real_gdp_per_capita_rm,22077.92,"RM per person, 2015 prices","DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Kedah,2022,real_gdp_per_capita_rm,23569.01,"RM per person, 2015 prices","DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Kedah,2023,real_gdp_per_capita_rm,23724.39,"RM per person, 2015 prices","DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Kedah,2024,real_gdp_per_capita_rm,24401.92,"RM per person, 2015 prices","DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Kedah,2025,real_gdp_per_capita_rm,25280.9,"RM per person, 2015 prices","DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Kedah,2019,students_per_teacher,10.59,students per teacher (government schools),"MOE via data.gov.my enrolment_school_district and teachers_district (primary + secondary, sex=both)",
+Kedah,2020,students_per_teacher,10.66,students per teacher (government schools),"MOE via data.gov.my enrolment_school_district and teachers_district (primary + secondary, sex=both)",
+Kedah,2021,students_per_teacher,10.91,students per teacher (government schools),"MOE via data.gov.my enrolment_school_district and teachers_district (primary + secondary, sex=both)",
+Kedah,2022,students_per_teacher,10.67,students per teacher (government schools),"MOE via data.gov.my enrolment_school_district and teachers_district (primary + secondary, sex=both)",
+Kedah,2023,students_per_teacher,10.91,students per teacher (government schools),"MOE via data.gov.my enrolment_school_district and teachers_district (primary + secondary, sex=both)",
+Kedah,2024,students_per_teacher,10.98,students per teacher (government schools),"MOE via data.gov.my enrolment_school_district and teachers_district (primary + secondary, sex=both)",
+Kedah,2025,students_per_teacher,10.97,students per teacher (government schools),"MOE via data.gov.my enrolment_school_district and teachers_district (primary + secondary, sex=both)",
+Kedah,2019,unemployment_rate,2.8,% of labour force,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Kedah,2020,unemployment_rate,4.2,% of labour force,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Kedah,2021,unemployment_rate,3.9,% of labour force,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Kedah,2022,unemployment_rate,3.0,% of labour force,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Kedah,2023,unemployment_rate,2.9,% of labour force,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Kedah,2024,unemployment_rate,2.5,% of labour force,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Kedah,2025,unemployment_rate,2.5,% of labour force,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Kedah,2019,upper_secondary_completion,96.6,% (can exceed 100),"MOE school completion rate (data.gov.my completion_school_state, sex=both)",Completion rate as published; it can exceed 100% when students finish outside the expected age cohort or move between states.
+Kedah,2020,upper_secondary_completion,96.7,% (can exceed 100),"MOE school completion rate (data.gov.my completion_school_state, sex=both)",Completion rate as published; it can exceed 100% when students finish outside the expected age cohort or move between states.
+Kedah,2021,upper_secondary_completion,100.5,% (can exceed 100),"MOE school completion rate (data.gov.my completion_school_state, sex=both)",Completion rate as published; it can exceed 100% when students finish outside the expected age cohort or move between states.
+Kedah,2022,upper_secondary_completion,99.2,% (can exceed 100),"MOE school completion rate (data.gov.my completion_school_state, sex=both)",Completion rate as published; it can exceed 100% when students finish outside the expected age cohort or move between states.
+Kedah,2023,upper_secondary_completion,98.7,% (can exceed 100),"MOE school completion rate (data.gov.my completion_school_state, sex=both)",Completion rate as published; it can exceed 100% when students finish outside the expected age cohort or move between states.
+Kedah,2024,upper_secondary_completion,96.4,% (can exceed 100),"MOE school completion rate (data.gov.my completion_school_state, sex=both)",Completion rate as published; it can exceed 100% when students finish outside the expected age cohort or move between states.
+Kedah,2025,upper_secondary_completion,97.1,% (can exceed 100),"MOE school completion rate (data.gov.my completion_school_state, sex=both)",Completion rate as published; it can exceed 100% when students finish outside the expected age cohort or move between states.
+Kelantan,2020,crime_assault_per_100k,28.12,"reported cases per 100,000 people","PDRM via data.gov.my crime_district (district=All, type=all)","Reported index crimes, not all crime."
+Kelantan,2021,crime_assault_per_100k,23.51,"reported cases per 100,000 people","PDRM via data.gov.my crime_district (district=All, type=all)","Reported index crimes, not all crime."
+Kelantan,2022,crime_assault_per_100k,24.47,"reported cases per 100,000 people","PDRM via data.gov.my crime_district (district=All, type=all)","Reported index crimes, not all crime."
+Kelantan,2023,crime_assault_per_100k,20.99,"reported cases per 100,000 people","PDRM via data.gov.my crime_district (district=All, type=all)","Reported index crimes, not all crime."
+Kelantan,2020,crime_property_per_100k,113.08,"reported cases per 100,000 people","PDRM via data.gov.my crime_district (district=All, type=all)","Reported index crimes, not all crime."
+Kelantan,2021,crime_property_per_100k,87.79,"reported cases per 100,000 people","PDRM via data.gov.my crime_district (district=All, type=all)","Reported index crimes, not all crime."
+Kelantan,2022,crime_property_per_100k,96.03,"reported cases per 100,000 people","PDRM via data.gov.my crime_district (district=All, type=all)","Reported index crimes, not all crime."
+Kelantan,2023,crime_property_per_100k,86.35,"reported cases per 100,000 people","PDRM via data.gov.my crime_district (district=All, type=all)","Reported index crimes, not all crime."
+Kelantan,2020,doctors_per_10k,17.16,"per 10,000 people",MOH via data.gov.my healthcare_staff,"Public-sector doctors (MOH data); private-sector doctors are not counted, so states with many private hospitals (e.g. Selangor, Pulau Pinang, Johor) look lower than they are."
+Kelantan,2021,doctors_per_10k,22.1,"per 10,000 people",MOH via data.gov.my healthcare_staff,"Public-sector doctors (MOH data); private-sector doctors are not counted, so states with many private hospitals (e.g. Selangor, Pulau Pinang, Johor) look lower than they are."
+Kelantan,2022,doctors_per_10k,22.16,"per 10,000 people",MOH via data.gov.my healthcare_staff,"Public-sector doctors (MOH data); private-sector doctors are not counted, so states with many private hospitals (e.g. Selangor, Pulau Pinang, Johor) look lower than they are."
+Kelantan,2019,gini_coefficient,0.38,0-1 (higher = more unequal),DOSM Household Income survey (data.gov.my hh_inequality_state),
+Kelantan,2022,gini_coefficient,0.39,0-1 (higher = more unequal),DOSM Household Income survey (data.gov.my hh_inequality_state),
+Kelantan,2024,gini_coefficient,0.36,0-1 (higher = more unequal),DOSM Household Income survey (data.gov.my hh_inequality_state),
+Kelantan,2019,hh_income_median_rm_month,3563.0,RM per month,"DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Kelantan,2020,hh_income_median_rm_month,3010.0,RM per month,"DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Kelantan,2022,hh_income_median_rm_month,3614.0,RM per month,"DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Kelantan,2024,hh_income_median_rm_month,4083.0,RM per month,"DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Kelantan,2020,hospital_beds_per_10k,15.54,"per 10,000 people","MOH via data.gov.my hospital_beds (district=All Districts, type=all)","Public-sector beds (MOH hospitals, other government hospitals and special institutions); private hospitals not included."
+Kelantan,2021,hospital_beds_per_10k,15.52,"per 10,000 people","MOH via data.gov.my hospital_beds (district=All Districts, type=all)","Public-sector beds (MOH hospitals, other government hospitals and special institutions); private hospitals not included."
+Kelantan,2022,hospital_beds_per_10k,16.22,"per 10,000 people","MOH via data.gov.my hospital_beds (district=All Districts, type=all)","Public-sector beds (MOH hospitals, other government hospitals and special institutions); private hospitals not included."
+Kelantan,2023,hospital_beds_per_10k,15.99,"per 10,000 people","MOH via data.gov.my hospital_beds (district=All Districts, type=all)","Public-sector beds (MOH hospitals, other government hospitals and special institutions); private hospitals not included."
+Kelantan,2024,hospital_beds_per_10k,15.82,"per 10,000 people","MOH via data.gov.my hospital_beds (district=All Districts, type=all)","Public-sector beds (MOH hospitals, other government hospitals and special institutions); private hospitals not included."
+Kelantan,2019,households_electricity_pct,100.0,% of households,DOSM Household Income & Basic Amenities survey (data.gov.my hh_access_amenities),
+Kelantan,2022,households_electricity_pct,100.0,% of households,DOSM Household Income & Basic Amenities survey (data.gov.my hh_access_amenities),
+Kelantan,2024,households_electricity_pct,100.0,% of households,DOSM Household Income & Basic Amenities survey (data.gov.my hh_access_amenities),
+Kelantan,2019,households_piped_water_pct,67.9,% of households,DOSM Household Income & Basic Amenities survey (data.gov.my hh_access_amenities),
+Kelantan,2022,households_piped_water_pct,70.2,% of households,DOSM Household Income & Basic Amenities survey (data.gov.my hh_access_amenities),
+Kelantan,2024,households_piped_water_pct,72.1,% of households,DOSM Household Income & Basic Amenities survey (data.gov.my hh_access_amenities),
+Kelantan,2019,households_sanitation_pct,100.0,% of households,DOSM Household Income & Basic Amenities survey (data.gov.my hh_access_amenities),
+Kelantan,2022,households_sanitation_pct,99.8,% of households,DOSM Household Income & Basic Amenities survey (data.gov.my hh_access_amenities),
+Kelantan,2024,households_sanitation_pct,100.0,% of households,DOSM Household Income & Basic Amenities survey (data.gov.my hh_access_amenities),
+Kelantan,2019,labour_force_participation,58.9,% of working-age population,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Kelantan,2020,labour_force_participation,56.5,% of working-age population,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Kelantan,2021,labour_force_participation,55.8,% of working-age population,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Kelantan,2022,labour_force_participation,56.3,% of working-age population,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Kelantan,2023,labour_force_participation,57.3,% of working-age population,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Kelantan,2024,labour_force_participation,57.7,% of working-age population,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Kelantan,2025,labour_force_participation,58.1,% of working-age population,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Kelantan,2019,life_expectancy,72.6,years at birth,"DOSM Abridged Life Tables (data.gov.my life_expectancy_state, sex=both)",
+Kelantan,2020,life_expectancy,72.2,years at birth,"DOSM Abridged Life Tables (data.gov.my life_expectancy_state, sex=both)",
+Kelantan,2021,life_expectancy,71.6,years at birth,"DOSM Abridged Life Tables (data.gov.my life_expectancy_state, sex=both)",
+Kelantan,2022,life_expectancy,71.4,years at birth,"DOSM Abridged Life Tables (data.gov.my life_expectancy_state, sex=both)",
+Kelantan,2023,life_expectancy,71.8,years at birth,"DOSM Abridged Life Tables (data.gov.my life_expectancy_state, sex=both)",
+Kelantan,2024,life_expectancy,72.9,years at birth,"DOSM Abridged Life Tables (data.gov.my life_expectancy_state, sex=both)",
+Kelantan,2025,life_expectancy,73.5,years at birth,"DOSM Abridged Life Tables (data.gov.my life_expectancy_state, sex=both)",
+Kelantan,2019,poverty_absolute_pct,12.4,% of households,"DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Kelantan,2020,poverty_absolute_pct,21.2,% of households,"DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Kelantan,2022,poverty_absolute_pct,13.2,% of households,"DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Kelantan,2024,poverty_absolute_pct,11.5,% of households,"DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Kelantan,2020,real_gdp_per_capita_rm,14051.72,"RM per person, 2015 prices","DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Kelantan,2021,real_gdp_per_capita_rm,14226.06,"RM per person, 2015 prices","DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Kelantan,2022,real_gdp_per_capita_rm,14713.52,"RM per person, 2015 prices","DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Kelantan,2023,real_gdp_per_capita_rm,14897.83,"RM per person, 2015 prices","DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Kelantan,2024,real_gdp_per_capita_rm,15148.59,"RM per person, 2015 prices","DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Kelantan,2025,real_gdp_per_capita_rm,15614.75,"RM per person, 2015 prices","DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Kelantan,2019,students_per_teacher,10.06,students per teacher (government schools),"MOE via data.gov.my enrolment_school_district and teachers_district (primary + secondary, sex=both)",
+Kelantan,2020,students_per_teacher,9.68,students per teacher (government schools),"MOE via data.gov.my enrolment_school_district and teachers_district (primary + secondary, sex=both)",
+Kelantan,2021,students_per_teacher,9.93,students per teacher (government schools),"MOE via data.gov.my enrolment_school_district and teachers_district (primary + secondary, sex=both)",
+Kelantan,2022,students_per_teacher,9.85,students per teacher (government schools),"MOE via data.gov.my enrolment_school_district and teachers_district (primary + secondary, sex=both)",
+Kelantan,2023,students_per_teacher,10.07,students per teacher (government schools),"MOE via data.gov.my enrolment_school_district and teachers_district (primary + secondary, sex=both)",
+Kelantan,2024,students_per_teacher,10.18,students per teacher (government schools),"MOE via data.gov.my enrolment_school_district and teachers_district (primary + secondary, sex=both)",
+Kelantan,2025,students_per_teacher,10.26,students per teacher (government schools),"MOE via data.gov.my enrolment_school_district and teachers_district (primary + secondary, sex=both)",
+Kelantan,2019,unemployment_rate,4.0,% of labour force,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Kelantan,2020,unemployment_rate,4.2,% of labour force,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Kelantan,2021,unemployment_rate,4.0,% of labour force,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Kelantan,2022,unemployment_rate,3.6,% of labour force,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Kelantan,2023,unemployment_rate,3.5,% of labour force,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Kelantan,2024,unemployment_rate,3.6,% of labour force,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Kelantan,2025,unemployment_rate,3.5,% of labour force,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Kelantan,2019,upper_secondary_completion,109.2,% (can exceed 100),"MOE school completion rate (data.gov.my completion_school_state, sex=both)",Completion rate as published; it can exceed 100% when students finish outside the expected age cohort or move between states.
+Kelantan,2020,upper_secondary_completion,97.7,% (can exceed 100),"MOE school completion rate (data.gov.my completion_school_state, sex=both)",Completion rate as published; it can exceed 100% when students finish outside the expected age cohort or move between states.
+Kelantan,2021,upper_secondary_completion,100.3,% (can exceed 100),"MOE school completion rate (data.gov.my completion_school_state, sex=both)",Completion rate as published; it can exceed 100% when students finish outside the expected age cohort or move between states.
+Kelantan,2022,upper_secondary_completion,99.4,% (can exceed 100),"MOE school completion rate (data.gov.my completion_school_state, sex=both)",Completion rate as published; it can exceed 100% when students finish outside the expected age cohort or move between states.
+Kelantan,2023,upper_secondary_completion,98.5,% (can exceed 100),"MOE school completion rate (data.gov.my completion_school_state, sex=both)",Completion rate as published; it can exceed 100% when students finish outside the expected age cohort or move between states.
+Kelantan,2024,upper_secondary_completion,98.7,% (can exceed 100),"MOE school completion rate (data.gov.my completion_school_state, sex=both)",Completion rate as published; it can exceed 100% when students finish outside the expected age cohort or move between states.
+Kelantan,2025,upper_secondary_completion,98.1,% (can exceed 100),"MOE school completion rate (data.gov.my completion_school_state, sex=both)",Completion rate as published; it can exceed 100% when students finish outside the expected age cohort or move between states.
+Melaka,2020,crime_assault_per_100k,36.66,"reported cases per 100,000 people","PDRM via data.gov.my crime_district (district=All, type=all)","Reported index crimes, not all crime."
+Melaka,2021,crime_assault_per_100k,30.96,"reported cases per 100,000 people","PDRM via data.gov.my crime_district (district=All, type=all)","Reported index crimes, not all crime."
+Melaka,2022,crime_assault_per_100k,26.17,"reported cases per 100,000 people","PDRM via data.gov.my crime_district (district=All, type=all)","Reported index crimes, not all crime."
+Melaka,2023,crime_assault_per_100k,30.17,"reported cases per 100,000 people","PDRM via data.gov.my crime_district (district=All, type=all)","Reported index crimes, not all crime."
+Melaka,2020,crime_property_per_100k,143.03,"reported cases per 100,000 people","PDRM via data.gov.my crime_district (district=All, type=all)","Reported index crimes, not all crime."
+Melaka,2021,crime_property_per_100k,99.45,"reported cases per 100,000 people","PDRM via data.gov.my crime_district (district=All, type=all)","Reported index crimes, not all crime."
+Melaka,2022,crime_property_per_100k,102.42,"reported cases per 100,000 people","PDRM via data.gov.my crime_district (district=All, type=all)","Reported index crimes, not all crime."
+Melaka,2023,crime_property_per_100k,111.63,"reported cases per 100,000 people","PDRM via data.gov.my crime_district (district=All, type=all)","Reported index crimes, not all crime."
+Melaka,2020,doctors_per_10k,12.92,"per 10,000 people",MOH via data.gov.my healthcare_staff,"Public-sector doctors (MOH data); private-sector doctors are not counted, so states with many private hospitals (e.g. Selangor, Pulau Pinang, Johor) look lower than they are."
+Melaka,2021,doctors_per_10k,20.02,"per 10,000 people",MOH via data.gov.my healthcare_staff,"Public-sector doctors (MOH data); private-sector doctors are not counted, so states with many private hospitals (e.g. Selangor, Pulau Pinang, Johor) look lower than they are."
+Melaka,2022,doctors_per_10k,21.03,"per 10,000 people",MOH via data.gov.my healthcare_staff,"Public-sector doctors (MOH data); private-sector doctors are not counted, so states with many private hospitals (e.g. Selangor, Pulau Pinang, Johor) look lower than they are."
+Melaka,2019,gini_coefficient,0.38,0-1 (higher = more unequal),DOSM Household Income survey (data.gov.my hh_inequality_state),
+Melaka,2022,gini_coefficient,0.37,0-1 (higher = more unequal),DOSM Household Income survey (data.gov.my hh_inequality_state),
+Melaka,2024,gini_coefficient,0.34,0-1 (higher = more unequal),DOSM Household Income survey (data.gov.my hh_inequality_state),
+Melaka,2019,hh_income_median_rm_month,6054.0,RM per month,"DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Melaka,2020,hh_income_median_rm_month,5447.0,RM per month,"DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Melaka,2022,hh_income_median_rm_month,6210.0,RM per month,"DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Melaka,2024,hh_income_median_rm_month,6891.0,RM per month,"DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Melaka,2020,hospital_beds_per_10k,14.31,"per 10,000 people","MOH via data.gov.my hospital_beds (district=All Districts, type=all)","Public-sector beds (MOH hospitals, other government hospitals and special institutions); private hospitals not included."
+Melaka,2021,hospital_beds_per_10k,14.33,"per 10,000 people","MOH via data.gov.my hospital_beds (district=All Districts, type=all)","Public-sector beds (MOH hospitals, other government hospitals and special institutions); private hospitals not included."
+Melaka,2022,hospital_beds_per_10k,14.42,"per 10,000 people","MOH via data.gov.my hospital_beds (district=All Districts, type=all)","Public-sector beds (MOH hospitals, other government hospitals and special institutions); private hospitals not included."
+Melaka,2023,hospital_beds_per_10k,14.15,"per 10,000 people","MOH via data.gov.my hospital_beds (district=All Districts, type=all)","Public-sector beds (MOH hospitals, other government hospitals and special institutions); private hospitals not included."
+Melaka,2024,hospital_beds_per_10k,12.89,"per 10,000 people","MOH via data.gov.my hospital_beds (district=All Districts, type=all)","Public-sector beds (MOH hospitals, other government hospitals and special institutions); private hospitals not included."
+Melaka,2019,households_electricity_pct,100.0,% of households,DOSM Household Income & Basic Amenities survey (data.gov.my hh_access_amenities),
+Melaka,2022,households_electricity_pct,100.0,% of households,DOSM Household Income & Basic Amenities survey (data.gov.my hh_access_amenities),
+Melaka,2024,households_electricity_pct,100.0,% of households,DOSM Household Income & Basic Amenities survey (data.gov.my hh_access_amenities),
+Melaka,2019,households_piped_water_pct,100.0,% of households,DOSM Household Income & Basic Amenities survey (data.gov.my hh_access_amenities),
+Melaka,2022,households_piped_water_pct,100.0,% of households,DOSM Household Income & Basic Amenities survey (data.gov.my hh_access_amenities),
+Melaka,2024,households_piped_water_pct,100.0,% of households,DOSM Household Income & Basic Amenities survey (data.gov.my hh_access_amenities),
+Melaka,2019,households_sanitation_pct,100.0,% of households,DOSM Household Income & Basic Amenities survey (data.gov.my hh_access_amenities),
+Melaka,2022,households_sanitation_pct,100.0,% of households,DOSM Household Income & Basic Amenities survey (data.gov.my hh_access_amenities),
+Melaka,2024,households_sanitation_pct,100.0,% of households,DOSM Household Income & Basic Amenities survey (data.gov.my hh_access_amenities),
+Melaka,2019,labour_force_participation,67.6,% of working-age population,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Melaka,2020,labour_force_participation,66.2,% of working-age population,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Melaka,2021,labour_force_participation,68.1,% of working-age population,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Melaka,2022,labour_force_participation,69.8,% of working-age population,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Melaka,2023,labour_force_participation,70.1,% of working-age population,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Melaka,2024,labour_force_participation,70.6,% of working-age population,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Melaka,2025,labour_force_participation,70.7,% of working-age population,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Melaka,2019,life_expectancy,74.9,years at birth,"DOSM Abridged Life Tables (data.gov.my life_expectancy_state, sex=both)",
+Melaka,2020,life_expectancy,74.0,years at birth,"DOSM Abridged Life Tables (data.gov.my life_expectancy_state, sex=both)",
+Melaka,2021,life_expectancy,73.1,years at birth,"DOSM Abridged Life Tables (data.gov.my life_expectancy_state, sex=both)",
+Melaka,2022,life_expectancy,73.0,years at birth,"DOSM Abridged Life Tables (data.gov.my life_expectancy_state, sex=both)",
+Melaka,2023,life_expectancy,73.1,years at birth,"DOSM Abridged Life Tables (data.gov.my life_expectancy_state, sex=both)",
+Melaka,2024,life_expectancy,73.9,years at birth,"DOSM Abridged Life Tables (data.gov.my life_expectancy_state, sex=both)",
+Melaka,2025,life_expectancy,74.5,years at birth,"DOSM Abridged Life Tables (data.gov.my life_expectancy_state, sex=both)",
+Melaka,2019,poverty_absolute_pct,3.9,% of households,"DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Melaka,2020,poverty_absolute_pct,6.1,% of households,"DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Melaka,2022,poverty_absolute_pct,4.2,% of households,"DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Melaka,2024,poverty_absolute_pct,3.0,% of households,"DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Melaka,2020,real_gdp_per_capita_rm,41096.2,"RM per person, 2015 prices","DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Melaka,2021,real_gdp_per_capita_rm,41684.05,"RM per person, 2015 prices","DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Melaka,2022,real_gdp_per_capita_rm,45190.4,"RM per person, 2015 prices","DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Melaka,2023,real_gdp_per_capita_rm,45613.1,"RM per person, 2015 prices","DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Melaka,2024,real_gdp_per_capita_rm,46664.95,"RM per person, 2015 prices","DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Melaka,2025,real_gdp_per_capita_rm,47800.39,"RM per person, 2015 prices","DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Melaka,2019,students_per_teacher,10.46,students per teacher (government schools),"MOE via data.gov.my enrolment_school_district and teachers_district (primary + secondary, sex=both)",
+Melaka,2020,students_per_teacher,10.45,students per teacher (government schools),"MOE via data.gov.my enrolment_school_district and teachers_district (primary + secondary, sex=both)",
+Melaka,2021,students_per_teacher,10.78,students per teacher (government schools),"MOE via data.gov.my enrolment_school_district and teachers_district (primary + secondary, sex=both)",
+Melaka,2022,students_per_teacher,10.67,students per teacher (government schools),"MOE via data.gov.my enrolment_school_district and teachers_district (primary + secondary, sex=both)",
+Melaka,2023,students_per_teacher,11.03,students per teacher (government schools),"MOE via data.gov.my enrolment_school_district and teachers_district (primary + secondary, sex=both)",
+Melaka,2024,students_per_teacher,11.11,students per teacher (government schools),"MOE via data.gov.my enrolment_school_district and teachers_district (primary + secondary, sex=both)",
+Melaka,2025,students_per_teacher,11.15,students per teacher (government schools),"MOE via data.gov.my enrolment_school_district and teachers_district (primary + secondary, sex=both)",
+Melaka,2019,unemployment_rate,1.1,% of labour force,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Melaka,2020,unemployment_rate,2.4,% of labour force,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Melaka,2021,unemployment_rate,2.1,% of labour force,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Melaka,2022,unemployment_rate,1.7,% of labour force,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Melaka,2023,unemployment_rate,1.6,% of labour force,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Melaka,2024,unemployment_rate,1.6,% of labour force,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Melaka,2025,unemployment_rate,1.6,% of labour force,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Melaka,2019,upper_secondary_completion,97.0,% (can exceed 100),"MOE school completion rate (data.gov.my completion_school_state, sex=both)",Completion rate as published; it can exceed 100% when students finish outside the expected age cohort or move between states.
+Melaka,2020,upper_secondary_completion,94.1,% (can exceed 100),"MOE school completion rate (data.gov.my completion_school_state, sex=both)",Completion rate as published; it can exceed 100% when students finish outside the expected age cohort or move between states.
+Melaka,2021,upper_secondary_completion,98.2,% (can exceed 100),"MOE school completion rate (data.gov.my completion_school_state, sex=both)",Completion rate as published; it can exceed 100% when students finish outside the expected age cohort or move between states.
+Melaka,2022,upper_secondary_completion,97.7,% (can exceed 100),"MOE school completion rate (data.gov.my completion_school_state, sex=both)",Completion rate as published; it can exceed 100% when students finish outside the expected age cohort or move between states.
+Melaka,2023,upper_secondary_completion,101.6,% (can exceed 100),"MOE school completion rate (data.gov.my completion_school_state, sex=both)",Completion rate as published; it can exceed 100% when students finish outside the expected age cohort or move between states.
+Melaka,2024,upper_secondary_completion,98.4,% (can exceed 100),"MOE school completion rate (data.gov.my completion_school_state, sex=both)",Completion rate as published; it can exceed 100% when students finish outside the expected age cohort or move between states.
+Melaka,2025,upper_secondary_completion,97.2,% (can exceed 100),"MOE school completion rate (data.gov.my completion_school_state, sex=both)",Completion rate as published; it can exceed 100% when students finish outside the expected age cohort or move between states.
+Negeri Sembilan,2020,crime_assault_per_100k,43.75,"reported cases per 100,000 people","PDRM via data.gov.my crime_district (district=All, type=all)","Reported index crimes, not all crime."
+Negeri Sembilan,2021,crime_assault_per_100k,36.04,"reported cases per 100,000 people","PDRM via data.gov.my crime_district (district=All, type=all)","Reported index crimes, not all crime."
+Negeri Sembilan,2022,crime_assault_per_100k,31.46,"reported cases per 100,000 people","PDRM via data.gov.my crime_district (district=All, type=all)","Reported index crimes, not all crime."
+Negeri Sembilan,2023,crime_assault_per_100k,34.06,"reported cases per 100,000 people","PDRM via data.gov.my crime_district (district=All, type=all)","Reported index crimes, not all crime."
+Negeri Sembilan,2020,crime_property_per_100k,158.83,"reported cases per 100,000 people","PDRM via data.gov.my crime_district (district=All, type=all)","Reported index crimes, not all crime."
+Negeri Sembilan,2021,crime_property_per_100k,116.34,"reported cases per 100,000 people","PDRM via data.gov.my crime_district (district=All, type=all)","Reported index crimes, not all crime."
+Negeri Sembilan,2022,crime_property_per_100k,116.23,"reported cases per 100,000 people","PDRM via data.gov.my crime_district (district=All, type=all)","Reported index crimes, not all crime."
+Negeri Sembilan,2023,crime_property_per_100k,120.72,"reported cases per 100,000 people","PDRM via data.gov.my crime_district (district=All, type=all)","Reported index crimes, not all crime."
+Negeri Sembilan,2020,doctors_per_10k,21.62,"per 10,000 people",MOH via data.gov.my healthcare_staff,"Public-sector doctors (MOH data); private-sector doctors are not counted, so states with many private hospitals (e.g. Selangor, Pulau Pinang, Johor) look lower than they are."
+Negeri Sembilan,2021,doctors_per_10k,22.4,"per 10,000 people",MOH via data.gov.my healthcare_staff,"Public-sector doctors (MOH data); private-sector doctors are not counted, so states with many private hospitals (e.g. Selangor, Pulau Pinang, Johor) look lower than they are."
+Negeri Sembilan,2022,doctors_per_10k,23.81,"per 10,000 people",MOH via data.gov.my healthcare_staff,"Public-sector doctors (MOH data); private-sector doctors are not counted, so states with many private hospitals (e.g. Selangor, Pulau Pinang, Johor) look lower than they are."
+Negeri Sembilan,2019,gini_coefficient,0.39,0-1 (higher = more unequal),DOSM Household Income survey (data.gov.my hh_inequality_state),
+Negeri Sembilan,2022,gini_coefficient,0.37,0-1 (higher = more unequal),DOSM Household Income survey (data.gov.my hh_inequality_state),
+Negeri Sembilan,2024,gini_coefficient,0.34,0-1 (higher = more unequal),DOSM Household Income survey (data.gov.my hh_inequality_state),
+Negeri Sembilan,2019,hh_income_median_rm_month,5005.0,RM per month,"DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Negeri Sembilan,2020,hh_income_median_rm_month,4478.0,RM per month,"DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Negeri Sembilan,2022,hh_income_median_rm_month,5226.0,RM per month,"DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Negeri Sembilan,2024,hh_income_median_rm_month,5591.0,RM per month,"DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Negeri Sembilan,2020,hospital_beds_per_10k,16.48,"per 10,000 people","MOH via data.gov.my hospital_beds (district=All Districts, type=all)","Public-sector beds (MOH hospitals, other government hospitals and special institutions); private hospitals not included."
+Negeri Sembilan,2021,hospital_beds_per_10k,16.42,"per 10,000 people","MOH via data.gov.my hospital_beds (district=All Districts, type=all)","Public-sector beds (MOH hospitals, other government hospitals and special institutions); private hospitals not included."
+Negeri Sembilan,2022,hospital_beds_per_10k,16.37,"per 10,000 people","MOH via data.gov.my hospital_beds (district=All Districts, type=all)","Public-sector beds (MOH hospitals, other government hospitals and special institutions); private hospitals not included."
+Negeri Sembilan,2023,hospital_beds_per_10k,16.15,"per 10,000 people","MOH via data.gov.my hospital_beds (district=All Districts, type=all)","Public-sector beds (MOH hospitals, other government hospitals and special institutions); private hospitals not included."
+Negeri Sembilan,2024,hospital_beds_per_10k,15.95,"per 10,000 people","MOH via data.gov.my hospital_beds (district=All Districts, type=all)","Public-sector beds (MOH hospitals, other government hospitals and special institutions); private hospitals not included."
+Negeri Sembilan,2019,households_electricity_pct,100.0,% of households,DOSM Household Income & Basic Amenities survey (data.gov.my hh_access_amenities),
+Negeri Sembilan,2022,households_electricity_pct,100.0,% of households,DOSM Household Income & Basic Amenities survey (data.gov.my hh_access_amenities),
+Negeri Sembilan,2024,households_electricity_pct,100.0,% of households,DOSM Household Income & Basic Amenities survey (data.gov.my hh_access_amenities),
+Negeri Sembilan,2019,households_piped_water_pct,99.9,% of households,DOSM Household Income & Basic Amenities survey (data.gov.my hh_access_amenities),
+Negeri Sembilan,2022,households_piped_water_pct,99.8,% of households,DOSM Household Income & Basic Amenities survey (data.gov.my hh_access_amenities),
+Negeri Sembilan,2024,households_piped_water_pct,99.9,% of households,DOSM Household Income & Basic Amenities survey (data.gov.my hh_access_amenities),
+Negeri Sembilan,2019,households_sanitation_pct,100.0,% of households,DOSM Household Income & Basic Amenities survey (data.gov.my hh_access_amenities),
+Negeri Sembilan,2022,households_sanitation_pct,100.0,% of households,DOSM Household Income & Basic Amenities survey (data.gov.my hh_access_amenities),
+Negeri Sembilan,2024,households_sanitation_pct,100.0,% of households,DOSM Household Income & Basic Amenities survey (data.gov.my hh_access_amenities),
+Negeri Sembilan,2019,labour_force_participation,64.7,% of working-age population,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Negeri Sembilan,2020,labour_force_participation,65.0,% of working-age population,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Negeri Sembilan,2021,labour_force_participation,64.3,% of working-age population,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Negeri Sembilan,2022,labour_force_participation,65.1,% of working-age population,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Negeri Sembilan,2023,labour_force_participation,66.1,% of working-age population,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Negeri Sembilan,2024,labour_force_participation,66.7,% of working-age population,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Negeri Sembilan,2025,labour_force_participation,66.4,% of working-age population,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Negeri Sembilan,2019,life_expectancy,73.8,years at birth,"DOSM Abridged Life Tables (data.gov.my life_expectancy_state, sex=both)",
+Negeri Sembilan,2020,life_expectancy,73.3,years at birth,"DOSM Abridged Life Tables (data.gov.my life_expectancy_state, sex=both)",
+Negeri Sembilan,2021,life_expectancy,73.1,years at birth,"DOSM Abridged Life Tables (data.gov.my life_expectancy_state, sex=both)",
+Negeri Sembilan,2022,life_expectancy,72.9,years at birth,"DOSM Abridged Life Tables (data.gov.my life_expectancy_state, sex=both)",
+Negeri Sembilan,2023,life_expectancy,72.9,years at birth,"DOSM Abridged Life Tables (data.gov.my life_expectancy_state, sex=both)",
+Negeri Sembilan,2024,life_expectancy,73.5,years at birth,"DOSM Abridged Life Tables (data.gov.my life_expectancy_state, sex=both)",
+Negeri Sembilan,2025,life_expectancy,73.9,years at birth,"DOSM Abridged Life Tables (data.gov.my life_expectancy_state, sex=both)",
+Negeri Sembilan,2019,poverty_absolute_pct,4.3,% of households,"DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Negeri Sembilan,2020,poverty_absolute_pct,6.5,% of households,"DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Negeri Sembilan,2022,poverty_absolute_pct,4.4,% of households,"DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Negeri Sembilan,2024,poverty_absolute_pct,4.0,% of households,"DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Negeri Sembilan,2020,real_gdp_per_capita_rm,38613.42,"RM per person, 2015 prices","DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Negeri Sembilan,2021,real_gdp_per_capita_rm,39683.68,"RM per person, 2015 prices","DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Negeri Sembilan,2022,real_gdp_per_capita_rm,42171.76,"RM per person, 2015 prices","DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Negeri Sembilan,2023,real_gdp_per_capita_rm,42413.73,"RM per person, 2015 prices","DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Negeri Sembilan,2024,real_gdp_per_capita_rm,43836.44,"RM per person, 2015 prices","DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Negeri Sembilan,2025,real_gdp_per_capita_rm,44832.62,"RM per person, 2015 prices","DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Negeri Sembilan,2019,students_per_teacher,10.49,students per teacher (government schools),"MOE via data.gov.my enrolment_school_district and teachers_district (primary + secondary, sex=both)",
+Negeri Sembilan,2020,students_per_teacher,10.61,students per teacher (government schools),"MOE via data.gov.my enrolment_school_district and teachers_district (primary + secondary, sex=both)",
+Negeri Sembilan,2021,students_per_teacher,10.95,students per teacher (government schools),"MOE via data.gov.my enrolment_school_district and teachers_district (primary + secondary, sex=both)",
+Negeri Sembilan,2022,students_per_teacher,10.93,students per teacher (government schools),"MOE via data.gov.my enrolment_school_district and teachers_district (primary + secondary, sex=both)",
+Negeri Sembilan,2023,students_per_teacher,11.1,students per teacher (government schools),"MOE via data.gov.my enrolment_school_district and teachers_district (primary + secondary, sex=both)",
+Negeri Sembilan,2024,students_per_teacher,11.14,students per teacher (government schools),"MOE via data.gov.my enrolment_school_district and teachers_district (primary + secondary, sex=both)",
+Negeri Sembilan,2025,students_per_teacher,11.27,students per teacher (government schools),"MOE via data.gov.my enrolment_school_district and teachers_district (primary + secondary, sex=both)",
+Negeri Sembilan,2019,unemployment_rate,3.1,% of labour force,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Negeri Sembilan,2020,unemployment_rate,3.8,% of labour force,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Negeri Sembilan,2021,unemployment_rate,4.0,% of labour force,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Negeri Sembilan,2022,unemployment_rate,3.4,% of labour force,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Negeri Sembilan,2023,unemployment_rate,3.2,% of labour force,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Negeri Sembilan,2024,unemployment_rate,3.1,% of labour force,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Negeri Sembilan,2025,unemployment_rate,2.8,% of labour force,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Negeri Sembilan,2019,upper_secondary_completion,96.9,% (can exceed 100),"MOE school completion rate (data.gov.my completion_school_state, sex=both)",Completion rate as published; it can exceed 100% when students finish outside the expected age cohort or move between states.
+Negeri Sembilan,2020,upper_secondary_completion,93.3,% (can exceed 100),"MOE school completion rate (data.gov.my completion_school_state, sex=both)",Completion rate as published; it can exceed 100% when students finish outside the expected age cohort or move between states.
+Negeri Sembilan,2021,upper_secondary_completion,98.6,% (can exceed 100),"MOE school completion rate (data.gov.my completion_school_state, sex=both)",Completion rate as published; it can exceed 100% when students finish outside the expected age cohort or move between states.
+Negeri Sembilan,2022,upper_secondary_completion,100.4,% (can exceed 100),"MOE school completion rate (data.gov.my completion_school_state, sex=both)",Completion rate as published; it can exceed 100% when students finish outside the expected age cohort or move between states.
+Negeri Sembilan,2023,upper_secondary_completion,98.2,% (can exceed 100),"MOE school completion rate (data.gov.my completion_school_state, sex=both)",Completion rate as published; it can exceed 100% when students finish outside the expected age cohort or move between states.
+Negeri Sembilan,2024,upper_secondary_completion,97.6,% (can exceed 100),"MOE school completion rate (data.gov.my completion_school_state, sex=both)",Completion rate as published; it can exceed 100% when students finish outside the expected age cohort or move between states.
+Negeri Sembilan,2025,upper_secondary_completion,97.3,% (can exceed 100),"MOE school completion rate (data.gov.my completion_school_state, sex=both)",Completion rate as published; it can exceed 100% when students finish outside the expected age cohort or move between states.
+Pahang,2020,crime_assault_per_100k,25.45,"reported cases per 100,000 people","PDRM via data.gov.my crime_district (district=All, type=all)","Reported index crimes, not all crime."
+Pahang,2021,crime_assault_per_100k,25.79,"reported cases per 100,000 people","PDRM via data.gov.my crime_district (district=All, type=all)","Reported index crimes, not all crime."
+Pahang,2022,crime_assault_per_100k,24.47,"reported cases per 100,000 people","PDRM via data.gov.my crime_district (district=All, type=all)","Reported index crimes, not all crime."
+Pahang,2023,crime_assault_per_100k,24.9,"reported cases per 100,000 people","PDRM via data.gov.my crime_district (district=All, type=all)","Reported index crimes, not all crime."
+Pahang,2020,crime_property_per_100k,121.03,"reported cases per 100,000 people","PDRM via data.gov.my crime_district (district=All, type=all)","Reported index crimes, not all crime."
+Pahang,2021,crime_property_per_100k,102.59,"reported cases per 100,000 people","PDRM via data.gov.my crime_district (district=All, type=all)","Reported index crimes, not all crime."
+Pahang,2022,crime_property_per_100k,92.24,"reported cases per 100,000 people","PDRM via data.gov.my crime_district (district=All, type=all)","Reported index crimes, not all crime."
+Pahang,2023,crime_property_per_100k,89.24,"reported cases per 100,000 people","PDRM via data.gov.my crime_district (district=All, type=all)","Reported index crimes, not all crime."
+Pahang,2020,doctors_per_10k,19.68,"per 10,000 people",MOH via data.gov.my healthcare_staff,"Public-sector doctors (MOH data); private-sector doctors are not counted, so states with many private hospitals (e.g. Selangor, Pulau Pinang, Johor) look lower than they are."
+Pahang,2021,doctors_per_10k,18.53,"per 10,000 people",MOH via data.gov.my healthcare_staff,"Public-sector doctors (MOH data); private-sector doctors are not counted, so states with many private hospitals (e.g. Selangor, Pulau Pinang, Johor) look lower than they are."
+Pahang,2022,doctors_per_10k,18.13,"per 10,000 people",MOH via data.gov.my healthcare_staff,"Public-sector doctors (MOH data); private-sector doctors are not counted, so states with many private hospitals (e.g. Selangor, Pulau Pinang, Johor) look lower than they are."
+Pahang,2019,gini_coefficient,0.33,0-1 (higher = more unequal),DOSM Household Income survey (data.gov.my hh_inequality_state),
+Pahang,2022,gini_coefficient,0.31,0-1 (higher = more unequal),DOSM Household Income survey (data.gov.my hh_inequality_state),
+Pahang,2024,gini_coefficient,0.32,0-1 (higher = more unequal),DOSM Household Income survey (data.gov.my hh_inequality_state),
+Pahang,2019,hh_income_median_rm_month,4440.0,RM per month,"DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Pahang,2020,hh_income_median_rm_month,4033.0,RM per month,"DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Pahang,2022,hh_income_median_rm_month,4753.0,RM per month,"DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Pahang,2024,hh_income_median_rm_month,4975.0,RM per month,"DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Pahang,2020,hospital_beds_per_10k,16.63,"per 10,000 people","MOH via data.gov.my hospital_beds (district=All Districts, type=all)","Public-sector beds (MOH hospitals, other government hospitals and special institutions); private hospitals not included."
+Pahang,2021,hospital_beds_per_10k,16.3,"per 10,000 people","MOH via data.gov.my hospital_beds (district=All Districts, type=all)","Public-sector beds (MOH hospitals, other government hospitals and special institutions); private hospitals not included."
+Pahang,2022,hospital_beds_per_10k,16.61,"per 10,000 people","MOH via data.gov.my hospital_beds (district=All Districts, type=all)","Public-sector beds (MOH hospitals, other government hospitals and special institutions); private hospitals not included."
+Pahang,2023,hospital_beds_per_10k,16.32,"per 10,000 people","MOH via data.gov.my hospital_beds (district=All Districts, type=all)","Public-sector beds (MOH hospitals, other government hospitals and special institutions); private hospitals not included."
+Pahang,2024,hospital_beds_per_10k,15.87,"per 10,000 people","MOH via data.gov.my hospital_beds (district=All Districts, type=all)","Public-sector beds (MOH hospitals, other government hospitals and special institutions); private hospitals not included."
+Pahang,2019,households_electricity_pct,100.0,% of households,DOSM Household Income & Basic Amenities survey (data.gov.my hh_access_amenities),
+Pahang,2022,households_electricity_pct,99.51,% of households,DOSM Household Income & Basic Amenities survey (data.gov.my hh_access_amenities),
+Pahang,2024,households_electricity_pct,100.0,% of households,DOSM Household Income & Basic Amenities survey (data.gov.my hh_access_amenities),
+Pahang,2019,households_piped_water_pct,97.9,% of households,DOSM Household Income & Basic Amenities survey (data.gov.my hh_access_amenities),
+Pahang,2022,households_piped_water_pct,98.3,% of households,DOSM Household Income & Basic Amenities survey (data.gov.my hh_access_amenities),
+Pahang,2024,households_piped_water_pct,98.8,% of households,DOSM Household Income & Basic Amenities survey (data.gov.my hh_access_amenities),
+Pahang,2019,households_sanitation_pct,99.98,% of households,DOSM Household Income & Basic Amenities survey (data.gov.my hh_access_amenities),
+Pahang,2022,households_sanitation_pct,99.4,% of households,DOSM Household Income & Basic Amenities survey (data.gov.my hh_access_amenities),
+Pahang,2024,households_sanitation_pct,99.9,% of households,DOSM Household Income & Basic Amenities survey (data.gov.my hh_access_amenities),
+Pahang,2019,labour_force_participation,66.4,% of working-age population,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Pahang,2020,labour_force_participation,65.9,% of working-age population,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Pahang,2021,labour_force_participation,64.3,% of working-age population,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Pahang,2022,labour_force_participation,64.6,% of working-age population,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Pahang,2023,labour_force_participation,65.1,% of working-age population,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Pahang,2024,labour_force_participation,65.4,% of working-age population,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Pahang,2025,labour_force_participation,65.4,% of working-age population,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Pahang,2019,life_expectancy,73.9,years at birth,"DOSM Abridged Life Tables (data.gov.my life_expectancy_state, sex=both)",
+Pahang,2020,life_expectancy,72.9,years at birth,"DOSM Abridged Life Tables (data.gov.my life_expectancy_state, sex=both)",
+Pahang,2021,life_expectancy,72.6,years at birth,"DOSM Abridged Life Tables (data.gov.my life_expectancy_state, sex=both)",
+Pahang,2022,life_expectancy,72.4,years at birth,"DOSM Abridged Life Tables (data.gov.my life_expectancy_state, sex=both)",
+Pahang,2023,life_expectancy,72.3,years at birth,"DOSM Abridged Life Tables (data.gov.my life_expectancy_state, sex=both)",
+Pahang,2024,life_expectancy,72.8,years at birth,"DOSM Abridged Life Tables (data.gov.my life_expectancy_state, sex=both)",
+Pahang,2025,life_expectancy,73.3,years at birth,"DOSM Abridged Life Tables (data.gov.my life_expectancy_state, sex=both)",
+Pahang,2019,poverty_absolute_pct,4.3,% of households,"DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Pahang,2020,poverty_absolute_pct,8.8,% of households,"DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Pahang,2022,poverty_absolute_pct,6.3,% of households,"DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Pahang,2024,poverty_absolute_pct,5.9,% of households,"DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Pahang,2020,real_gdp_per_capita_rm,34490.96,"RM per person, 2015 prices","DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Pahang,2021,real_gdp_per_capita_rm,34617.61,"RM per person, 2015 prices","DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Pahang,2022,real_gdp_per_capita_rm,38249.52,"RM per person, 2015 prices","DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Pahang,2023,real_gdp_per_capita_rm,39566.13,"RM per person, 2015 prices","DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Pahang,2024,real_gdp_per_capita_rm,41226.86,"RM per person, 2015 prices","DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Pahang,2025,real_gdp_per_capita_rm,42320.06,"RM per person, 2015 prices","DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Pahang,2019,students_per_teacher,9.38,students per teacher (government schools),"MOE via data.gov.my enrolment_school_district and teachers_district (primary + secondary, sex=both)",
+Pahang,2020,students_per_teacher,9.48,students per teacher (government schools),"MOE via data.gov.my enrolment_school_district and teachers_district (primary + secondary, sex=both)",
+Pahang,2021,students_per_teacher,9.8,students per teacher (government schools),"MOE via data.gov.my enrolment_school_district and teachers_district (primary + secondary, sex=both)",
+Pahang,2022,students_per_teacher,9.73,students per teacher (government schools),"MOE via data.gov.my enrolment_school_district and teachers_district (primary + secondary, sex=both)",
+Pahang,2023,students_per_teacher,9.96,students per teacher (government schools),"MOE via data.gov.my enrolment_school_district and teachers_district (primary + secondary, sex=both)",
+Pahang,2024,students_per_teacher,10.09,students per teacher (government schools),"MOE via data.gov.my enrolment_school_district and teachers_district (primary + secondary, sex=both)",
+Pahang,2025,students_per_teacher,10.2,students per teacher (government schools),"MOE via data.gov.my enrolment_school_district and teachers_district (primary + secondary, sex=both)",
+Pahang,2019,unemployment_rate,2.9,% of labour force,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Pahang,2020,unemployment_rate,3.2,% of labour force,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Pahang,2021,unemployment_rate,3.3,% of labour force,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Pahang,2022,unemployment_rate,2.3,% of labour force,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Pahang,2023,unemployment_rate,2.0,% of labour force,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Pahang,2024,unemployment_rate,2.0,% of labour force,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Pahang,2025,unemployment_rate,1.8,% of labour force,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Pahang,2019,upper_secondary_completion,92.9,% (can exceed 100),"MOE school completion rate (data.gov.my completion_school_state, sex=both)",Completion rate as published; it can exceed 100% when students finish outside the expected age cohort or move between states.
+Pahang,2020,upper_secondary_completion,97.5,% (can exceed 100),"MOE school completion rate (data.gov.my completion_school_state, sex=both)",Completion rate as published; it can exceed 100% when students finish outside the expected age cohort or move between states.
+Pahang,2021,upper_secondary_completion,99.6,% (can exceed 100),"MOE school completion rate (data.gov.my completion_school_state, sex=both)",Completion rate as published; it can exceed 100% when students finish outside the expected age cohort or move between states.
+Pahang,2022,upper_secondary_completion,100.0,% (can exceed 100),"MOE school completion rate (data.gov.my completion_school_state, sex=both)",Completion rate as published; it can exceed 100% when students finish outside the expected age cohort or move between states.
+Pahang,2023,upper_secondary_completion,98.3,% (can exceed 100),"MOE school completion rate (data.gov.my completion_school_state, sex=both)",Completion rate as published; it can exceed 100% when students finish outside the expected age cohort or move between states.
+Pahang,2024,upper_secondary_completion,96.9,% (can exceed 100),"MOE school completion rate (data.gov.my completion_school_state, sex=both)",Completion rate as published; it can exceed 100% when students finish outside the expected age cohort or move between states.
+Pahang,2025,upper_secondary_completion,97.5,% (can exceed 100),"MOE school completion rate (data.gov.my completion_school_state, sex=both)",Completion rate as published; it can exceed 100% when students finish outside the expected age cohort or move between states.
+Perak,2020,crime_assault_per_100k,31.61,"reported cases per 100,000 people","PDRM via data.gov.my crime_district (district=All, type=all)","Reported index crimes, not all crime."
+Perak,2021,crime_assault_per_100k,29.69,"reported cases per 100,000 people","PDRM via data.gov.my crime_district (district=All, type=all)","Reported index crimes, not all crime."
+Perak,2022,crime_assault_per_100k,30.62,"reported cases per 100,000 people","PDRM via data.gov.my crime_district (district=All, type=all)","Reported index crimes, not all crime."
+Perak,2023,crime_assault_per_100k,33.54,"reported cases per 100,000 people","PDRM via data.gov.my crime_district (district=All, type=all)","Reported index crimes, not all crime."
+Perak,2020,crime_property_per_100k,104.13,"reported cases per 100,000 people","PDRM via data.gov.my crime_district (district=All, type=all)","Reported index crimes, not all crime."
+Perak,2021,crime_property_per_100k,86.57,"reported cases per 100,000 people","PDRM via data.gov.my crime_district (district=All, type=all)","Reported index crimes, not all crime."
+Perak,2022,crime_property_per_100k,99.03,"reported cases per 100,000 people","PDRM via data.gov.my crime_district (district=All, type=all)","Reported index crimes, not all crime."
+Perak,2023,crime_property_per_100k,107.07,"reported cases per 100,000 people","PDRM via data.gov.my crime_district (district=All, type=all)","Reported index crimes, not all crime."
+Perak,2020,doctors_per_10k,12.54,"per 10,000 people",MOH via data.gov.my healthcare_staff,"Public-sector doctors (MOH data); private-sector doctors are not counted, so states with many private hospitals (e.g. Selangor, Pulau Pinang, Johor) look lower than they are."
+Perak,2021,doctors_per_10k,16.15,"per 10,000 people",MOH via data.gov.my healthcare_staff,"Public-sector doctors (MOH data); private-sector doctors are not counted, so states with many private hospitals (e.g. Selangor, Pulau Pinang, Johor) look lower than they are."
+Perak,2022,doctors_per_10k,16.76,"per 10,000 people",MOH via data.gov.my healthcare_staff,"Public-sector doctors (MOH data); private-sector doctors are not counted, so states with many private hospitals (e.g. Selangor, Pulau Pinang, Johor) look lower than they are."
+Perak,2019,gini_coefficient,0.38,0-1 (higher = more unequal),DOSM Household Income survey (data.gov.my hh_inequality_state),
+Perak,2022,gini_coefficient,0.37,0-1 (higher = more unequal),DOSM Household Income survey (data.gov.my hh_inequality_state),
+Perak,2024,gini_coefficient,0.3,0-1 (higher = more unequal),DOSM Household Income survey (data.gov.my hh_inequality_state),
+Perak,2019,hh_income_median_rm_month,4273.0,RM per month,"DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Perak,2020,hh_income_median_rm_month,3759.0,RM per month,"DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Perak,2022,hh_income_median_rm_month,4494.0,RM per month,"DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Perak,2024,hh_income_median_rm_month,4687.0,RM per month,"DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Perak,2020,hospital_beds_per_10k,22.2,"per 10,000 people","MOH via data.gov.my hospital_beds (district=All Districts, type=all)","Public-sector beds (MOH hospitals, other government hospitals and special institutions); private hospitals not included."
+Perak,2021,hospital_beds_per_10k,23.55,"per 10,000 people","MOH via data.gov.my hospital_beds (district=All Districts, type=all)","Public-sector beds (MOH hospitals, other government hospitals and special institutions); private hospitals not included."
+Perak,2022,hospital_beds_per_10k,23.41,"per 10,000 people","MOH via data.gov.my hospital_beds (district=All Districts, type=all)","Public-sector beds (MOH hospitals, other government hospitals and special institutions); private hospitals not included."
+Perak,2023,hospital_beds_per_10k,23.33,"per 10,000 people","MOH via data.gov.my hospital_beds (district=All Districts, type=all)","Public-sector beds (MOH hospitals, other government hospitals and special institutions); private hospitals not included."
+Perak,2024,hospital_beds_per_10k,23.43,"per 10,000 people","MOH via data.gov.my hospital_beds (district=All Districts, type=all)","Public-sector beds (MOH hospitals, other government hospitals and special institutions); private hospitals not included."
+Perak,2019,households_electricity_pct,100.0,% of households,DOSM Household Income & Basic Amenities survey (data.gov.my hh_access_amenities),
+Perak,2022,households_electricity_pct,100.0,% of households,DOSM Household Income & Basic Amenities survey (data.gov.my hh_access_amenities),
+Perak,2024,households_electricity_pct,100.0,% of households,DOSM Household Income & Basic Amenities survey (data.gov.my hh_access_amenities),
+Perak,2019,households_piped_water_pct,99.4,% of households,DOSM Household Income & Basic Amenities survey (data.gov.my hh_access_amenities),
+Perak,2022,households_piped_water_pct,99.2,% of households,DOSM Household Income & Basic Amenities survey (data.gov.my hh_access_amenities),
+Perak,2024,households_piped_water_pct,99.4,% of households,DOSM Household Income & Basic Amenities survey (data.gov.my hh_access_amenities),
+Perak,2019,households_sanitation_pct,99.99,% of households,DOSM Household Income & Basic Amenities survey (data.gov.my hh_access_amenities),
+Perak,2022,households_sanitation_pct,100.0,% of households,DOSM Household Income & Basic Amenities survey (data.gov.my hh_access_amenities),
+Perak,2024,households_sanitation_pct,100.0,% of households,DOSM Household Income & Basic Amenities survey (data.gov.my hh_access_amenities),
+Perak,2019,labour_force_participation,63.6,% of working-age population,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Perak,2020,labour_force_participation,64.3,% of working-age population,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Perak,2021,labour_force_participation,64.9,% of working-age population,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Perak,2022,labour_force_participation,65.4,% of working-age population,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Perak,2023,labour_force_participation,66.0,% of working-age population,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Perak,2024,labour_force_participation,66.5,% of working-age population,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Perak,2025,labour_force_participation,67.0,% of working-age population,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Perak,2019,life_expectancy,74.2,years at birth,"DOSM Abridged Life Tables (data.gov.my life_expectancy_state, sex=both)",
+Perak,2020,life_expectancy,73.7,years at birth,"DOSM Abridged Life Tables (data.gov.my life_expectancy_state, sex=both)",
+Perak,2021,life_expectancy,73.3,years at birth,"DOSM Abridged Life Tables (data.gov.my life_expectancy_state, sex=both)",
+Perak,2022,life_expectancy,73.0,years at birth,"DOSM Abridged Life Tables (data.gov.my life_expectancy_state, sex=both)",
+Perak,2023,life_expectancy,72.9,years at birth,"DOSM Abridged Life Tables (data.gov.my life_expectancy_state, sex=both)",
+Perak,2024,life_expectancy,73.5,years at birth,"DOSM Abridged Life Tables (data.gov.my life_expectancy_state, sex=both)",
+Perak,2025,life_expectancy,73.8,years at birth,"DOSM Abridged Life Tables (data.gov.my life_expectancy_state, sex=both)",
+Perak,2019,poverty_absolute_pct,7.3,% of households,"DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Perak,2020,poverty_absolute_pct,11.4,% of households,"DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Perak,2022,poverty_absolute_pct,7.5,% of households,"DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Perak,2024,poverty_absolute_pct,6.9,% of households,"DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Perak,2020,real_gdp_per_capita_rm,29753.2,"RM per person, 2015 prices","DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Perak,2021,real_gdp_per_capita_rm,30567.21,"RM per person, 2015 prices","DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Perak,2022,real_gdp_per_capita_rm,31986.51,"RM per person, 2015 prices","DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Perak,2023,real_gdp_per_capita_rm,32549.62,"RM per person, 2015 prices","DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Perak,2024,real_gdp_per_capita_rm,33712.13,"RM per person, 2015 prices","DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Perak,2025,real_gdp_per_capita_rm,35561.96,"RM per person, 2015 prices","DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Perak,2019,students_per_teacher,9.35,students per teacher (government schools),"MOE via data.gov.my enrolment_school_district and teachers_district (primary + secondary, sex=both)",
+Perak,2020,students_per_teacher,9.35,students per teacher (government schools),"MOE via data.gov.my enrolment_school_district and teachers_district (primary + secondary, sex=both)",
+Perak,2021,students_per_teacher,9.61,students per teacher (government schools),"MOE via data.gov.my enrolment_school_district and teachers_district (primary + secondary, sex=both)",
+Perak,2022,students_per_teacher,9.46,students per teacher (government schools),"MOE via data.gov.my enrolment_school_district and teachers_district (primary + secondary, sex=both)",
+Perak,2023,students_per_teacher,9.58,students per teacher (government schools),"MOE via data.gov.my enrolment_school_district and teachers_district (primary + secondary, sex=both)",
+Perak,2024,students_per_teacher,9.5,students per teacher (government schools),"MOE via data.gov.my enrolment_school_district and teachers_district (primary + secondary, sex=both)",
+Perak,2025,students_per_teacher,9.46,students per teacher (government schools),"MOE via data.gov.my enrolment_school_district and teachers_district (primary + secondary, sex=both)",
+Perak,2019,unemployment_rate,3.4,% of labour force,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Perak,2020,unemployment_rate,4.5,% of labour force,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Perak,2021,unemployment_rate,4.7,% of labour force,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Perak,2022,unemployment_rate,4.4,% of labour force,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Perak,2023,unemployment_rate,3.9,% of labour force,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Perak,2024,unemployment_rate,3.6,% of labour force,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Perak,2025,unemployment_rate,3.5,% of labour force,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Perak,2019,upper_secondary_completion,97.9,% (can exceed 100),"MOE school completion rate (data.gov.my completion_school_state, sex=both)",Completion rate as published; it can exceed 100% when students finish outside the expected age cohort or move between states.
+Perak,2020,upper_secondary_completion,92.4,% (can exceed 100),"MOE school completion rate (data.gov.my completion_school_state, sex=both)",Completion rate as published; it can exceed 100% when students finish outside the expected age cohort or move between states.
+Perak,2021,upper_secondary_completion,98.8,% (can exceed 100),"MOE school completion rate (data.gov.my completion_school_state, sex=both)",Completion rate as published; it can exceed 100% when students finish outside the expected age cohort or move between states.
+Perak,2022,upper_secondary_completion,100.3,% (can exceed 100),"MOE school completion rate (data.gov.my completion_school_state, sex=both)",Completion rate as published; it can exceed 100% when students finish outside the expected age cohort or move between states.
+Perak,2023,upper_secondary_completion,96.8,% (can exceed 100),"MOE school completion rate (data.gov.my completion_school_state, sex=both)",Completion rate as published; it can exceed 100% when students finish outside the expected age cohort or move between states.
+Perak,2024,upper_secondary_completion,97.6,% (can exceed 100),"MOE school completion rate (data.gov.my completion_school_state, sex=both)",Completion rate as published; it can exceed 100% when students finish outside the expected age cohort or move between states.
+Perak,2025,upper_secondary_completion,97.7,% (can exceed 100),"MOE school completion rate (data.gov.my completion_school_state, sex=both)",Completion rate as published; it can exceed 100% when students finish outside the expected age cohort or move between states.
+Perlis,2020,crime_assault_per_100k,28.43,"reported cases per 100,000 people","PDRM via data.gov.my crime_district (district=All, type=all)","Reported index crimes, not all crime."
+Perlis,2021,crime_assault_per_100k,27.82,"reported cases per 100,000 people","PDRM via data.gov.my crime_district (district=All, type=all)","Reported index crimes, not all crime."
+Perlis,2022,crime_assault_per_100k,28.3,"reported cases per 100,000 people","PDRM via data.gov.my crime_district (district=All, type=all)","Reported index crimes, not all crime."
+Perlis,2023,crime_assault_per_100k,25.62,"reported cases per 100,000 people","PDRM via data.gov.my crime_district (district=All, type=all)","Reported index crimes, not all crime."
+Perlis,2020,crime_property_per_100k,144.61,"reported cases per 100,000 people","PDRM via data.gov.my crime_district (district=All, type=all)","Reported index crimes, not all crime."
+Perlis,2021,crime_property_per_100k,123.78,"reported cases per 100,000 people","PDRM via data.gov.my crime_district (district=All, type=all)","Reported index crimes, not all crime."
+Perlis,2022,crime_property_per_100k,110.42,"reported cases per 100,000 people","PDRM via data.gov.my crime_district (district=All, type=all)","Reported index crimes, not all crime."
+Perlis,2023,crime_property_per_100k,90.19,"reported cases per 100,000 people","PDRM via data.gov.my crime_district (district=All, type=all)","Reported index crimes, not all crime."
+Perlis,2020,doctors_per_10k,26.29,"per 10,000 people",MOH via data.gov.my healthcare_staff,"Public-sector doctors (MOH data); private-sector doctors are not counted, so states with many private hospitals (e.g. Selangor, Pulau Pinang, Johor) look lower than they are."
+Perlis,2021,doctors_per_10k,22.39,"per 10,000 people",MOH via data.gov.my healthcare_staff,"Public-sector doctors (MOH data); private-sector doctors are not counted, so states with many private hospitals (e.g. Selangor, Pulau Pinang, Johor) look lower than they are."
+Perlis,2022,doctors_per_10k,22.57,"per 10,000 people",MOH via data.gov.my healthcare_staff,"Public-sector doctors (MOH data); private-sector doctors are not counted, so states with many private hospitals (e.g. Selangor, Pulau Pinang, Johor) look lower than they are."
+Perlis,2019,gini_coefficient,0.33,0-1 (higher = more unequal),DOSM Household Income survey (data.gov.my hh_inequality_state),
+Perlis,2022,gini_coefficient,0.34,0-1 (higher = more unequal),DOSM Household Income survey (data.gov.my hh_inequality_state),
+Perlis,2024,gini_coefficient,0.33,0-1 (higher = more unequal),DOSM Household Income survey (data.gov.my hh_inequality_state),
+Perlis,2019,hh_income_median_rm_month,4594.0,RM per month,"DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Perlis,2020,hh_income_median_rm_month,4043.0,RM per month,"DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Perlis,2022,hh_income_median_rm_month,4713.0,RM per month,"DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Perlis,2024,hh_income_median_rm_month,4950.0,RM per month,"DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Perlis,2020,hospital_beds_per_10k,17.83,"per 10,000 people","MOH via data.gov.my hospital_beds (district=All Districts, type=all)","Public-sector beds (MOH hospitals, other government hospitals and special institutions); private hospitals not included."
+Perlis,2021,hospital_beds_per_10k,17.66,"per 10,000 people","MOH via data.gov.my hospital_beds (district=All Districts, type=all)","Public-sector beds (MOH hospitals, other government hospitals and special institutions); private hospitals not included."
+Perlis,2022,hospital_beds_per_10k,17.53,"per 10,000 people","MOH via data.gov.my hospital_beds (district=All Districts, type=all)","Public-sector beds (MOH hospitals, other government hospitals and special institutions); private hospitals not included."
+Perlis,2023,hospital_beds_per_10k,17.36,"per 10,000 people","MOH via data.gov.my hospital_beds (district=All Districts, type=all)","Public-sector beds (MOH hospitals, other government hospitals and special institutions); private hospitals not included."
+Perlis,2024,hospital_beds_per_10k,17.42,"per 10,000 people","MOH via data.gov.my hospital_beds (district=All Districts, type=all)","Public-sector beds (MOH hospitals, other government hospitals and special institutions); private hospitals not included."
+Perlis,2019,households_electricity_pct,100.0,% of households,DOSM Household Income & Basic Amenities survey (data.gov.my hh_access_amenities),
+Perlis,2022,households_electricity_pct,100.0,% of households,DOSM Household Income & Basic Amenities survey (data.gov.my hh_access_amenities),
+Perlis,2024,households_electricity_pct,100.0,% of households,DOSM Household Income & Basic Amenities survey (data.gov.my hh_access_amenities),
+Perlis,2019,households_piped_water_pct,99.6,% of households,DOSM Household Income & Basic Amenities survey (data.gov.my hh_access_amenities),
+Perlis,2022,households_piped_water_pct,100.0,% of households,DOSM Household Income & Basic Amenities survey (data.gov.my hh_access_amenities),
+Perlis,2024,households_piped_water_pct,100.0,% of households,DOSM Household Income & Basic Amenities survey (data.gov.my hh_access_amenities),
+Perlis,2019,households_sanitation_pct,100.0,% of households,DOSM Household Income & Basic Amenities survey (data.gov.my hh_access_amenities),
+Perlis,2022,households_sanitation_pct,100.0,% of households,DOSM Household Income & Basic Amenities survey (data.gov.my hh_access_amenities),
+Perlis,2024,households_sanitation_pct,100.0,% of households,DOSM Household Income & Basic Amenities survey (data.gov.my hh_access_amenities),
+Perlis,2019,labour_force_participation,64.7,% of working-age population,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Perlis,2020,labour_force_participation,59.6,% of working-age population,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Perlis,2021,labour_force_participation,59.6,% of working-age population,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Perlis,2022,labour_force_participation,60.3,% of working-age population,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Perlis,2023,labour_force_participation,61.7,% of working-age population,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Perlis,2024,labour_force_participation,62.0,% of working-age population,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Perlis,2025,labour_force_participation,62.3,% of working-age population,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Perlis,2019,life_expectancy,72.0,years at birth,"DOSM Abridged Life Tables (data.gov.my life_expectancy_state, sex=both)",
+Perlis,2020,life_expectancy,72.8,years at birth,"DOSM Abridged Life Tables (data.gov.my life_expectancy_state, sex=both)",
+Perlis,2021,life_expectancy,72.4,years at birth,"DOSM Abridged Life Tables (data.gov.my life_expectancy_state, sex=both)",
+Perlis,2022,life_expectancy,72.3,years at birth,"DOSM Abridged Life Tables (data.gov.my life_expectancy_state, sex=both)",
+Perlis,2023,life_expectancy,72.4,years at birth,"DOSM Abridged Life Tables (data.gov.my life_expectancy_state, sex=both)",
+Perlis,2024,life_expectancy,73.0,years at birth,"DOSM Abridged Life Tables (data.gov.my life_expectancy_state, sex=both)",
+Perlis,2025,life_expectancy,73.3,years at birth,"DOSM Abridged Life Tables (data.gov.my life_expectancy_state, sex=both)",
+Perlis,2019,poverty_absolute_pct,3.9,% of households,"DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Perlis,2020,poverty_absolute_pct,9.9,% of households,"DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Perlis,2022,poverty_absolute_pct,4.0,% of households,"DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Perlis,2024,poverty_absolute_pct,3.6,% of households,"DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Perlis,2020,real_gdp_per_capita_rm,20305.61,"RM per person, 2015 prices","DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Perlis,2021,real_gdp_per_capita_rm,20398.64,"RM per person, 2015 prices","DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Perlis,2022,real_gdp_per_capita_rm,21428.42,"RM per person, 2015 prices","DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Perlis,2023,real_gdp_per_capita_rm,21675.67,"RM per person, 2015 prices","DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Perlis,2024,real_gdp_per_capita_rm,22050.99,"RM per person, 2015 prices","DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Perlis,2025,real_gdp_per_capita_rm,22476.68,"RM per person, 2015 prices","DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Perlis,2019,students_per_teacher,8.81,students per teacher (government schools),"MOE via data.gov.my enrolment_school_district and teachers_district (primary + secondary, sex=both)",
+Perlis,2020,students_per_teacher,8.84,students per teacher (government schools),"MOE via data.gov.my enrolment_school_district and teachers_district (primary + secondary, sex=both)",
+Perlis,2021,students_per_teacher,9.19,students per teacher (government schools),"MOE via data.gov.my enrolment_school_district and teachers_district (primary + secondary, sex=both)",
+Perlis,2022,students_per_teacher,9.24,students per teacher (government schools),"MOE via data.gov.my enrolment_school_district and teachers_district (primary + secondary, sex=both)",
+Perlis,2023,students_per_teacher,9.48,students per teacher (government schools),"MOE via data.gov.my enrolment_school_district and teachers_district (primary + secondary, sex=both)",
+Perlis,2024,students_per_teacher,9.68,students per teacher (government schools),"MOE via data.gov.my enrolment_school_district and teachers_district (primary + secondary, sex=both)",
+Perlis,2025,students_per_teacher,9.67,students per teacher (government schools),"MOE via data.gov.my enrolment_school_district and teachers_district (primary + secondary, sex=both)",
+Perlis,2019,unemployment_rate,3.3,% of labour force,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Perlis,2020,unemployment_rate,4.3,% of labour force,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Perlis,2021,unemployment_rate,4.4,% of labour force,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Perlis,2022,unemployment_rate,4.3,% of labour force,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Perlis,2023,unemployment_rate,4.4,% of labour force,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Perlis,2024,unemployment_rate,4.1,% of labour force,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Perlis,2025,unemployment_rate,3.9,% of labour force,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Perlis,2019,upper_secondary_completion,94.6,% (can exceed 100),"MOE school completion rate (data.gov.my completion_school_state, sex=both)",Completion rate as published; it can exceed 100% when students finish outside the expected age cohort or move between states.
+Perlis,2020,upper_secondary_completion,93.3,% (can exceed 100),"MOE school completion rate (data.gov.my completion_school_state, sex=both)",Completion rate as published; it can exceed 100% when students finish outside the expected age cohort or move between states.
+Perlis,2021,upper_secondary_completion,97.4,% (can exceed 100),"MOE school completion rate (data.gov.my completion_school_state, sex=both)",Completion rate as published; it can exceed 100% when students finish outside the expected age cohort or move between states.
+Perlis,2022,upper_secondary_completion,97.9,% (can exceed 100),"MOE school completion rate (data.gov.my completion_school_state, sex=both)",Completion rate as published; it can exceed 100% when students finish outside the expected age cohort or move between states.
+Perlis,2023,upper_secondary_completion,95.7,% (can exceed 100),"MOE school completion rate (data.gov.my completion_school_state, sex=both)",Completion rate as published; it can exceed 100% when students finish outside the expected age cohort or move between states.
+Perlis,2024,upper_secondary_completion,95.1,% (can exceed 100),"MOE school completion rate (data.gov.my completion_school_state, sex=both)",Completion rate as published; it can exceed 100% when students finish outside the expected age cohort or move between states.
+Perlis,2025,upper_secondary_completion,96.5,% (can exceed 100),"MOE school completion rate (data.gov.my completion_school_state, sex=both)",Completion rate as published; it can exceed 100% when students finish outside the expected age cohort or move between states.
+Pulau Pinang,2020,crime_assault_per_100k,48.38,"reported cases per 100,000 people","PDRM via data.gov.my crime_district (district=All, type=all)","Reported index crimes, not all crime."
+Pulau Pinang,2021,crime_assault_per_100k,53.51,"reported cases per 100,000 people","PDRM via data.gov.my crime_district (district=All, type=all)","Reported index crimes, not all crime."
+Pulau Pinang,2022,crime_assault_per_100k,54.4,"reported cases per 100,000 people","PDRM via data.gov.my crime_district (district=All, type=all)","Reported index crimes, not all crime."
+Pulau Pinang,2023,crime_assault_per_100k,46.29,"reported cases per 100,000 people","PDRM via data.gov.my crime_district (district=All, type=all)","Reported index crimes, not all crime."
+Pulau Pinang,2020,crime_property_per_100k,173.01,"reported cases per 100,000 people","PDRM via data.gov.my crime_district (district=All, type=all)","Reported index crimes, not all crime."
+Pulau Pinang,2021,crime_property_per_100k,166.61,"reported cases per 100,000 people","PDRM via data.gov.my crime_district (district=All, type=all)","Reported index crimes, not all crime."
+Pulau Pinang,2022,crime_property_per_100k,144.52,"reported cases per 100,000 people","PDRM via data.gov.my crime_district (district=All, type=all)","Reported index crimes, not all crime."
+Pulau Pinang,2023,crime_property_per_100k,157.15,"reported cases per 100,000 people","PDRM via data.gov.my crime_district (district=All, type=all)","Reported index crimes, not all crime."
+Pulau Pinang,2020,doctors_per_10k,18.15,"per 10,000 people",MOH via data.gov.my healthcare_staff,"Public-sector doctors (MOH data); private-sector doctors are not counted, so states with many private hospitals (e.g. Selangor, Pulau Pinang, Johor) look lower than they are."
+Pulau Pinang,2021,doctors_per_10k,17.38,"per 10,000 people",MOH via data.gov.my healthcare_staff,"Public-sector doctors (MOH data); private-sector doctors are not counted, so states with many private hospitals (e.g. Selangor, Pulau Pinang, Johor) look lower than they are."
+Pulau Pinang,2022,doctors_per_10k,17.21,"per 10,000 people",MOH via data.gov.my healthcare_staff,"Public-sector doctors (MOH data); private-sector doctors are not counted, so states with many private hospitals (e.g. Selangor, Pulau Pinang, Johor) look lower than they are."
+Pulau Pinang,2019,gini_coefficient,0.36,0-1 (higher = more unequal),DOSM Household Income survey (data.gov.my hh_inequality_state),
+Pulau Pinang,2022,gini_coefficient,0.37,0-1 (higher = more unequal),DOSM Household Income survey (data.gov.my hh_inequality_state),
+Pulau Pinang,2024,gini_coefficient,0.31,0-1 (higher = more unequal),DOSM Household Income survey (data.gov.my hh_inequality_state),
+Pulau Pinang,2019,hh_income_median_rm_month,6169.0,RM per month,"DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Pulau Pinang,2020,hh_income_median_rm_month,5474.0,RM per month,"DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Pulau Pinang,2022,hh_income_median_rm_month,6502.0,RM per month,"DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Pulau Pinang,2024,hh_income_median_rm_month,7386.0,RM per month,"DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Pulau Pinang,2020,hospital_beds_per_10k,12.14,"per 10,000 people","MOH via data.gov.my hospital_beds (district=All Districts, type=all)","Public-sector beds (MOH hospitals, other government hospitals and special institutions); private hospitals not included."
+Pulau Pinang,2021,hospital_beds_per_10k,12.26,"per 10,000 people","MOH via data.gov.my hospital_beds (district=All Districts, type=all)","Public-sector beds (MOH hospitals, other government hospitals and special institutions); private hospitals not included."
+Pulau Pinang,2022,hospital_beds_per_10k,12.28,"per 10,000 people","MOH via data.gov.my hospital_beds (district=All Districts, type=all)","Public-sector beds (MOH hospitals, other government hospitals and special institutions); private hospitals not included."
+Pulau Pinang,2023,hospital_beds_per_10k,12.02,"per 10,000 people","MOH via data.gov.my hospital_beds (district=All Districts, type=all)","Public-sector beds (MOH hospitals, other government hospitals and special institutions); private hospitals not included."
+Pulau Pinang,2024,hospital_beds_per_10k,11.82,"per 10,000 people","MOH via data.gov.my hospital_beds (district=All Districts, type=all)","Public-sector beds (MOH hospitals, other government hospitals and special institutions); private hospitals not included."
+Pulau Pinang,2019,households_electricity_pct,100.0,% of households,DOSM Household Income & Basic Amenities survey (data.gov.my hh_access_amenities),
+Pulau Pinang,2022,households_electricity_pct,100.0,% of households,DOSM Household Income & Basic Amenities survey (data.gov.my hh_access_amenities),
+Pulau Pinang,2024,households_electricity_pct,100.0,% of households,DOSM Household Income & Basic Amenities survey (data.gov.my hh_access_amenities),
+Pulau Pinang,2019,households_piped_water_pct,99.9,% of households,DOSM Household Income & Basic Amenities survey (data.gov.my hh_access_amenities),
+Pulau Pinang,2022,households_piped_water_pct,100.0,% of households,DOSM Household Income & Basic Amenities survey (data.gov.my hh_access_amenities),
+Pulau Pinang,2024,households_piped_water_pct,100.0,% of households,DOSM Household Income & Basic Amenities survey (data.gov.my hh_access_amenities),
+Pulau Pinang,2019,households_sanitation_pct,99.95,% of households,DOSM Household Income & Basic Amenities survey (data.gov.my hh_access_amenities),
+Pulau Pinang,2022,households_sanitation_pct,100.0,% of households,DOSM Household Income & Basic Amenities survey (data.gov.my hh_access_amenities),
+Pulau Pinang,2024,households_sanitation_pct,100.0,% of households,DOSM Household Income & Basic Amenities survey (data.gov.my hh_access_amenities),
+Pulau Pinang,2019,labour_force_participation,67.3,% of working-age population,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Pulau Pinang,2020,labour_force_participation,68.0,% of working-age population,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Pulau Pinang,2021,labour_force_participation,69.4,% of working-age population,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Pulau Pinang,2022,labour_force_participation,70.1,% of working-age population,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Pulau Pinang,2023,labour_force_participation,71.3,% of working-age population,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Pulau Pinang,2024,labour_force_participation,72.0,% of working-age population,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Pulau Pinang,2025,labour_force_participation,72.2,% of working-age population,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Pulau Pinang,2019,life_expectancy,75.5,years at birth,"DOSM Abridged Life Tables (data.gov.my life_expectancy_state, sex=both)",
+Pulau Pinang,2020,life_expectancy,74.2,years at birth,"DOSM Abridged Life Tables (data.gov.my life_expectancy_state, sex=both)",
+Pulau Pinang,2021,life_expectancy,73.7,years at birth,"DOSM Abridged Life Tables (data.gov.my life_expectancy_state, sex=both)",
+Pulau Pinang,2022,life_expectancy,73.5,years at birth,"DOSM Abridged Life Tables (data.gov.my life_expectancy_state, sex=both)",
+Pulau Pinang,2023,life_expectancy,73.7,years at birth,"DOSM Abridged Life Tables (data.gov.my life_expectancy_state, sex=both)",
+Pulau Pinang,2024,life_expectancy,74.6,years at birth,"DOSM Abridged Life Tables (data.gov.my life_expectancy_state, sex=both)",
+Pulau Pinang,2025,life_expectancy,75.1,years at birth,"DOSM Abridged Life Tables (data.gov.my life_expectancy_state, sex=both)",
+Pulau Pinang,2019,poverty_absolute_pct,1.9,% of households,"DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Pulau Pinang,2020,poverty_absolute_pct,3.3,% of households,"DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Pulau Pinang,2022,poverty_absolute_pct,2.0,% of households,"DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Pulau Pinang,2024,poverty_absolute_pct,1.9,% of households,"DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Pulau Pinang,2020,real_gdp_per_capita_rm,53258.26,"RM per person, 2015 prices","DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Pulau Pinang,2021,real_gdp_per_capita_rm,56967.78,"RM per person, 2015 prices","DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Pulau Pinang,2022,real_gdp_per_capita_rm,64495.98,"RM per person, 2015 prices","DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Pulau Pinang,2023,real_gdp_per_capita_rm,65468.2,"RM per person, 2015 prices","DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Pulau Pinang,2024,real_gdp_per_capita_rm,67446.4,"RM per person, 2015 prices","DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Pulau Pinang,2025,real_gdp_per_capita_rm,72207.16,"RM per person, 2015 prices","DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Pulau Pinang,2019,students_per_teacher,11.46,students per teacher (government schools),"MOE via data.gov.my enrolment_school_district and teachers_district (primary + secondary, sex=both)",
+Pulau Pinang,2020,students_per_teacher,11.5,students per teacher (government schools),"MOE via data.gov.my enrolment_school_district and teachers_district (primary + secondary, sex=both)",
+Pulau Pinang,2021,students_per_teacher,11.75,students per teacher (government schools),"MOE via data.gov.my enrolment_school_district and teachers_district (primary + secondary, sex=both)",
+Pulau Pinang,2022,students_per_teacher,11.59,students per teacher (government schools),"MOE via data.gov.my enrolment_school_district and teachers_district (primary + secondary, sex=both)",
+Pulau Pinang,2023,students_per_teacher,11.82,students per teacher (government schools),"MOE via data.gov.my enrolment_school_district and teachers_district (primary + secondary, sex=both)",
+Pulau Pinang,2024,students_per_teacher,11.86,students per teacher (government schools),"MOE via data.gov.my enrolment_school_district and teachers_district (primary + secondary, sex=both)",
+Pulau Pinang,2025,students_per_teacher,11.73,students per teacher (government schools),"MOE via data.gov.my enrolment_school_district and teachers_district (primary + secondary, sex=both)",
+Pulau Pinang,2019,unemployment_rate,2.0,% of labour force,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Pulau Pinang,2020,unemployment_rate,3.6,% of labour force,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Pulau Pinang,2021,unemployment_rate,3.6,% of labour force,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Pulau Pinang,2022,unemployment_rate,2.7,% of labour force,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Pulau Pinang,2023,unemployment_rate,2.2,% of labour force,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Pulau Pinang,2024,unemployment_rate,2.0,% of labour force,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Pulau Pinang,2025,unemployment_rate,1.9,% of labour force,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Pulau Pinang,2019,upper_secondary_completion,96.9,% (can exceed 100),"MOE school completion rate (data.gov.my completion_school_state, sex=both)",Completion rate as published; it can exceed 100% when students finish outside the expected age cohort or move between states.
+Pulau Pinang,2020,upper_secondary_completion,92.0,% (can exceed 100),"MOE school completion rate (data.gov.my completion_school_state, sex=both)",Completion rate as published; it can exceed 100% when students finish outside the expected age cohort or move between states.
+Pulau Pinang,2021,upper_secondary_completion,95.5,% (can exceed 100),"MOE school completion rate (data.gov.my completion_school_state, sex=both)",Completion rate as published; it can exceed 100% when students finish outside the expected age cohort or move between states.
+Pulau Pinang,2022,upper_secondary_completion,100.5,% (can exceed 100),"MOE school completion rate (data.gov.my completion_school_state, sex=both)",Completion rate as published; it can exceed 100% when students finish outside the expected age cohort or move between states.
+Pulau Pinang,2023,upper_secondary_completion,97.7,% (can exceed 100),"MOE school completion rate (data.gov.my completion_school_state, sex=both)",Completion rate as published; it can exceed 100% when students finish outside the expected age cohort or move between states.
+Pulau Pinang,2024,upper_secondary_completion,97.9,% (can exceed 100),"MOE school completion rate (data.gov.my completion_school_state, sex=both)",Completion rate as published; it can exceed 100% when students finish outside the expected age cohort or move between states.
+Pulau Pinang,2025,upper_secondary_completion,97.9,% (can exceed 100),"MOE school completion rate (data.gov.my completion_school_state, sex=both)",Completion rate as published; it can exceed 100% when students finish outside the expected age cohort or move between states.
+Sabah,2020,crime_assault_per_100k,14.13,"reported cases per 100,000 people","PDRM via data.gov.my crime_district (district=All, type=all)","Reported index crimes, not all crime."
+Sabah,2021,crime_assault_per_100k,12.13,"reported cases per 100,000 people","PDRM via data.gov.my crime_district (district=All, type=all)","Reported index crimes, not all crime."
+Sabah,2022,crime_assault_per_100k,15.11,"reported cases per 100,000 people","PDRM via data.gov.my crime_district (district=All, type=all)","Reported index crimes, not all crime."
+Sabah,2023,crime_assault_per_100k,14.86,"reported cases per 100,000 people","PDRM via data.gov.my crime_district (district=All, type=all)","Reported index crimes, not all crime."
+Sabah,2020,crime_property_per_100k,96.99,"reported cases per 100,000 people","PDRM via data.gov.my crime_district (district=All, type=all)","Reported index crimes, not all crime."
+Sabah,2021,crime_property_per_100k,88.32,"reported cases per 100,000 people","PDRM via data.gov.my crime_district (district=All, type=all)","Reported index crimes, not all crime."
+Sabah,2022,crime_property_per_100k,104.98,"reported cases per 100,000 people","PDRM via data.gov.my crime_district (district=All, type=all)","Reported index crimes, not all crime."
+Sabah,2023,crime_property_per_100k,99.73,"reported cases per 100,000 people","PDRM via data.gov.my crime_district (district=All, type=all)","Reported index crimes, not all crime."
+Sabah,2020,doctors_per_10k,11.45,"per 10,000 people",MOH via data.gov.my healthcare_staff,"Public-sector doctors (MOH data); private-sector doctors are not counted, so states with many private hospitals (e.g. Selangor, Pulau Pinang, Johor) look lower than they are."
+Sabah,2021,doctors_per_10k,12.65,"per 10,000 people",MOH via data.gov.my healthcare_staff,"Public-sector doctors (MOH data); private-sector doctors are not counted, so states with many private hospitals (e.g. Selangor, Pulau Pinang, Johor) look lower than they are."
+Sabah,2022,doctors_per_10k,12.28,"per 10,000 people",MOH via data.gov.my healthcare_staff,"Public-sector doctors (MOH data); private-sector doctors are not counted, so states with many private hospitals (e.g. Selangor, Pulau Pinang, Johor) look lower than they are."
+Sabah,2019,gini_coefficient,0.4,0-1 (higher = more unequal),DOSM Household Income survey (data.gov.my hh_inequality_state),
+Sabah,2022,gini_coefficient,0.4,0-1 (higher = more unequal),DOSM Household Income survey (data.gov.my hh_inequality_state),
+Sabah,2024,gini_coefficient,0.41,0-1 (higher = more unequal),DOSM Household Income survey (data.gov.my hh_inequality_state),
+Sabah,2019,hh_income_median_rm_month,4235.0,RM per month,"DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Sabah,2020,hh_income_median_rm_month,3773.0,RM per month,"DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Sabah,2022,hh_income_median_rm_month,4577.0,RM per month,"DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Sabah,2024,hh_income_median_rm_month,4890.0,RM per month,"DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Sabah,2020,hospital_beds_per_10k,14.66,"per 10,000 people","MOH via data.gov.my hospital_beds (district=All Districts, type=all)","Public-sector beds (MOH hospitals, other government hospitals and special institutions); private hospitals not included."
+Sabah,2021,hospital_beds_per_10k,14.72,"per 10,000 people","MOH via data.gov.my hospital_beds (district=All Districts, type=all)","Public-sector beds (MOH hospitals, other government hospitals and special institutions); private hospitals not included."
+Sabah,2022,hospital_beds_per_10k,14.8,"per 10,000 people","MOH via data.gov.my hospital_beds (district=All Districts, type=all)","Public-sector beds (MOH hospitals, other government hospitals and special institutions); private hospitals not included."
+Sabah,2023,hospital_beds_per_10k,14.12,"per 10,000 people","MOH via data.gov.my hospital_beds (district=All Districts, type=all)","Public-sector beds (MOH hospitals, other government hospitals and special institutions); private hospitals not included."
+Sabah,2024,hospital_beds_per_10k,13.62,"per 10,000 people","MOH via data.gov.my hospital_beds (district=All Districts, type=all)","Public-sector beds (MOH hospitals, other government hospitals and special institutions); private hospitals not included."
+Sabah,2019,households_electricity_pct,99.7,% of households,DOSM Household Income & Basic Amenities survey (data.gov.my hh_access_amenities),
+Sabah,2022,households_electricity_pct,99.03,% of households,DOSM Household Income & Basic Amenities survey (data.gov.my hh_access_amenities),
+Sabah,2024,households_electricity_pct,99.2,% of households,DOSM Household Income & Basic Amenities survey (data.gov.my hh_access_amenities),
+Sabah,2019,households_piped_water_pct,84.7,% of households,DOSM Household Income & Basic Amenities survey (data.gov.my hh_access_amenities),
+Sabah,2022,households_piped_water_pct,87.6,% of households,DOSM Household Income & Basic Amenities survey (data.gov.my hh_access_amenities),
+Sabah,2024,households_piped_water_pct,89.2,% of households,DOSM Household Income & Basic Amenities survey (data.gov.my hh_access_amenities),
+Sabah,2019,households_sanitation_pct,95.61,% of households,DOSM Household Income & Basic Amenities survey (data.gov.my hh_access_amenities),
+Sabah,2022,households_sanitation_pct,98.8,% of households,DOSM Household Income & Basic Amenities survey (data.gov.my hh_access_amenities),
+Sabah,2024,households_sanitation_pct,99.2,% of households,DOSM Household Income & Basic Amenities survey (data.gov.my hh_access_amenities),
+Sabah,2019,labour_force_participation,70.0,% of working-age population,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Sabah,2020,labour_force_participation,68.3,% of working-age population,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Sabah,2021,labour_force_participation,68.7,% of working-age population,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Sabah,2022,labour_force_participation,69.1,% of working-age population,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Sabah,2023,labour_force_participation,70.1,% of working-age population,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Sabah,2024,labour_force_participation,70.9,% of working-age population,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Sabah,2025,labour_force_participation,70.3,% of working-age population,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Sabah,2019,life_expectancy,74.2,years at birth,"DOSM Abridged Life Tables (data.gov.my life_expectancy_state, sex=both)",
+Sabah,2020,life_expectancy,74.3,years at birth,"DOSM Abridged Life Tables (data.gov.my life_expectancy_state, sex=both)",
+Sabah,2021,life_expectancy,73.4,years at birth,"DOSM Abridged Life Tables (data.gov.my life_expectancy_state, sex=both)",
+Sabah,2022,life_expectancy,73.1,years at birth,"DOSM Abridged Life Tables (data.gov.my life_expectancy_state, sex=both)",
+Sabah,2023,life_expectancy,73.7,years at birth,"DOSM Abridged Life Tables (data.gov.my life_expectancy_state, sex=both)",
+Sabah,2024,life_expectancy,74.7,years at birth,"DOSM Abridged Life Tables (data.gov.my life_expectancy_state, sex=both)",
+Sabah,2025,life_expectancy,75.0,years at birth,"DOSM Abridged Life Tables (data.gov.my life_expectancy_state, sex=both)",
+Sabah,2019,poverty_absolute_pct,19.5,% of households,"DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Sabah,2020,poverty_absolute_pct,25.3,% of households,"DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Sabah,2022,poverty_absolute_pct,19.7,% of households,"DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Sabah,2024,poverty_absolute_pct,17.7,% of households,"DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Sabah,2020,real_gdp_per_capita_rm,22768.24,"RM per person, 2015 prices","DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Sabah,2021,real_gdp_per_capita_rm,23149.52,"RM per person, 2015 prices","DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Sabah,2022,real_gdp_per_capita_rm,24043.58,"RM per person, 2015 prices","DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Sabah,2023,real_gdp_per_capita_rm,23232.84,"RM per person, 2015 prices","DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Sabah,2024,real_gdp_per_capita_rm,22583.11,"RM per person, 2015 prices","DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Sabah,2025,real_gdp_per_capita_rm,23644.68,"RM per person, 2015 prices","DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Sabah,2019,students_per_teacher,11.23,students per teacher (government schools),"MOE via data.gov.my enrolment_school_district and teachers_district (primary + secondary, sex=both)",
+Sabah,2020,students_per_teacher,11.16,students per teacher (government schools),"MOE via data.gov.my enrolment_school_district and teachers_district (primary + secondary, sex=both)",
+Sabah,2021,students_per_teacher,11.52,students per teacher (government schools),"MOE via data.gov.my enrolment_school_district and teachers_district (primary + secondary, sex=both)",
+Sabah,2022,students_per_teacher,11.52,students per teacher (government schools),"MOE via data.gov.my enrolment_school_district and teachers_district (primary + secondary, sex=both)",
+Sabah,2023,students_per_teacher,11.55,students per teacher (government schools),"MOE via data.gov.my enrolment_school_district and teachers_district (primary + secondary, sex=both)",
+Sabah,2024,students_per_teacher,11.48,students per teacher (government schools),"MOE via data.gov.my enrolment_school_district and teachers_district (primary + secondary, sex=both)",
+Sabah,2025,students_per_teacher,11.46,students per teacher (government schools),"MOE via data.gov.my enrolment_school_district and teachers_district (primary + secondary, sex=both)",
+Sabah,2019,unemployment_rate,5.8,% of labour force,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Sabah,2020,unemployment_rate,8.2,% of labour force,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Sabah,2021,unemployment_rate,8.5,% of labour force,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Sabah,2022,unemployment_rate,7.7,% of labour force,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Sabah,2023,unemployment_rate,7.5,% of labour force,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Sabah,2024,unemployment_rate,7.6,% of labour force,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Sabah,2025,unemployment_rate,7.2,% of labour force,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Sabah,2019,upper_secondary_completion,95.3,% (can exceed 100),"MOE school completion rate (data.gov.my completion_school_state, sex=both)",Completion rate as published; it can exceed 100% when students finish outside the expected age cohort or move between states.
+Sabah,2020,upper_secondary_completion,94.2,% (can exceed 100),"MOE school completion rate (data.gov.my completion_school_state, sex=both)",Completion rate as published; it can exceed 100% when students finish outside the expected age cohort or move between states.
+Sabah,2021,upper_secondary_completion,98.7,% (can exceed 100),"MOE school completion rate (data.gov.my completion_school_state, sex=both)",Completion rate as published; it can exceed 100% when students finish outside the expected age cohort or move between states.
+Sabah,2022,upper_secondary_completion,99.6,% (can exceed 100),"MOE school completion rate (data.gov.my completion_school_state, sex=both)",Completion rate as published; it can exceed 100% when students finish outside the expected age cohort or move between states.
+Sabah,2023,upper_secondary_completion,96.3,% (can exceed 100),"MOE school completion rate (data.gov.my completion_school_state, sex=both)",Completion rate as published; it can exceed 100% when students finish outside the expected age cohort or move between states.
+Sabah,2024,upper_secondary_completion,96.3,% (can exceed 100),"MOE school completion rate (data.gov.my completion_school_state, sex=both)",Completion rate as published; it can exceed 100% when students finish outside the expected age cohort or move between states.
+Sabah,2025,upper_secondary_completion,96.3,% (can exceed 100),"MOE school completion rate (data.gov.my completion_school_state, sex=both)",Completion rate as published; it can exceed 100% when students finish outside the expected age cohort or move between states.
+Sarawak,2020,crime_assault_per_100k,31.01,"reported cases per 100,000 people","PDRM via data.gov.my crime_district (district=All, type=all)","Reported index crimes, not all crime."
+Sarawak,2021,crime_assault_per_100k,24.05,"reported cases per 100,000 people","PDRM via data.gov.my crime_district (district=All, type=all)","Reported index crimes, not all crime."
+Sarawak,2022,crime_assault_per_100k,23.77,"reported cases per 100,000 people","PDRM via data.gov.my crime_district (district=All, type=all)","Reported index crimes, not all crime."
+Sarawak,2023,crime_assault_per_100k,22.24,"reported cases per 100,000 people","PDRM via data.gov.my crime_district (district=All, type=all)","Reported index crimes, not all crime."
+Sarawak,2020,crime_property_per_100k,207.4,"reported cases per 100,000 people","PDRM via data.gov.my crime_district (district=All, type=all)","Reported index crimes, not all crime."
+Sarawak,2021,crime_property_per_100k,150.11,"reported cases per 100,000 people","PDRM via data.gov.my crime_district (district=All, type=all)","Reported index crimes, not all crime."
+Sarawak,2022,crime_property_per_100k,133.37,"reported cases per 100,000 people","PDRM via data.gov.my crime_district (district=All, type=all)","Reported index crimes, not all crime."
+Sarawak,2023,crime_property_per_100k,138.95,"reported cases per 100,000 people","PDRM via data.gov.my crime_district (district=All, type=all)","Reported index crimes, not all crime."
+Sarawak,2020,doctors_per_10k,16.86,"per 10,000 people",MOH via data.gov.my healthcare_staff,"Public-sector doctors (MOH data); private-sector doctors are not counted, so states with many private hospitals (e.g. Selangor, Pulau Pinang, Johor) look lower than they are."
+Sarawak,2021,doctors_per_10k,14.83,"per 10,000 people",MOH via data.gov.my healthcare_staff,"Public-sector doctors (MOH data); private-sector doctors are not counted, so states with many private hospitals (e.g. Selangor, Pulau Pinang, Johor) look lower than they are."
+Sarawak,2022,doctors_per_10k,16.19,"per 10,000 people",MOH via data.gov.my healthcare_staff,"Public-sector doctors (MOH data); private-sector doctors are not counted, so states with many private hospitals (e.g. Selangor, Pulau Pinang, Johor) look lower than they are."
+Sarawak,2019,gini_coefficient,0.39,0-1 (higher = more unequal),DOSM Household Income survey (data.gov.my hh_inequality_state),
+Sarawak,2022,gini_coefficient,0.38,0-1 (higher = more unequal),DOSM Household Income survey (data.gov.my hh_inequality_state),
+Sarawak,2024,gini_coefficient,0.36,0-1 (higher = more unequal),DOSM Household Income survey (data.gov.my hh_inequality_state),
+Sarawak,2019,hh_income_median_rm_month,4544.0,RM per month,"DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Sarawak,2020,hh_income_median_rm_month,3831.0,RM per month,"DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Sarawak,2022,hh_income_median_rm_month,4978.0,RM per month,"DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Sarawak,2024,hh_income_median_rm_month,5504.0,RM per month,"DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Sarawak,2020,hospital_beds_per_10k,16.9,"per 10,000 people","MOH via data.gov.my hospital_beds (district=All Districts, type=all)","Public-sector beds (MOH hospitals, other government hospitals and special institutions); private hospitals not included."
+Sarawak,2021,hospital_beds_per_10k,16.62,"per 10,000 people","MOH via data.gov.my hospital_beds (district=All Districts, type=all)","Public-sector beds (MOH hospitals, other government hospitals and special institutions); private hospitals not included."
+Sarawak,2022,hospital_beds_per_10k,16.65,"per 10,000 people","MOH via data.gov.my hospital_beds (district=All Districts, type=all)","Public-sector beds (MOH hospitals, other government hospitals and special institutions); private hospitals not included."
+Sarawak,2023,hospital_beds_per_10k,16.58,"per 10,000 people","MOH via data.gov.my hospital_beds (district=All Districts, type=all)","Public-sector beds (MOH hospitals, other government hospitals and special institutions); private hospitals not included."
+Sarawak,2024,hospital_beds_per_10k,16.64,"per 10,000 people","MOH via data.gov.my hospital_beds (district=All Districts, type=all)","Public-sector beds (MOH hospitals, other government hospitals and special institutions); private hospitals not included."
+Sarawak,2019,households_electricity_pct,99.8,% of households,DOSM Household Income & Basic Amenities survey (data.gov.my hh_access_amenities),
+Sarawak,2022,households_electricity_pct,97.8,% of households,DOSM Household Income & Basic Amenities survey (data.gov.my hh_access_amenities),
+Sarawak,2024,households_electricity_pct,99.1,% of households,DOSM Household Income & Basic Amenities survey (data.gov.my hh_access_amenities),
+Sarawak,2019,households_piped_water_pct,86.4,% of households,DOSM Household Income & Basic Amenities survey (data.gov.my hh_access_amenities),
+Sarawak,2022,households_piped_water_pct,90.0,% of households,DOSM Household Income & Basic Amenities survey (data.gov.my hh_access_amenities),
+Sarawak,2024,households_piped_water_pct,92.7,% of households,DOSM Household Income & Basic Amenities survey (data.gov.my hh_access_amenities),
+Sarawak,2019,households_sanitation_pct,99.73,% of households,DOSM Household Income & Basic Amenities survey (data.gov.my hh_access_amenities),
+Sarawak,2022,households_sanitation_pct,100.0,% of households,DOSM Household Income & Basic Amenities survey (data.gov.my hh_access_amenities),
+Sarawak,2024,households_sanitation_pct,100.0,% of households,DOSM Household Income & Basic Amenities survey (data.gov.my hh_access_amenities),
+Sarawak,2019,labour_force_participation,68.4,% of working-age population,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Sarawak,2020,labour_force_participation,66.2,% of working-age population,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Sarawak,2021,labour_force_participation,66.4,% of working-age population,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Sarawak,2022,labour_force_participation,67.5,% of working-age population,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Sarawak,2023,labour_force_participation,69.0,% of working-age population,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Sarawak,2024,labour_force_participation,69.7,% of working-age population,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Sarawak,2025,labour_force_participation,69.8,% of working-age population,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Sarawak,2019,life_expectancy,76.3,years at birth,"DOSM Abridged Life Tables (data.gov.my life_expectancy_state, sex=both)",
+Sarawak,2020,life_expectancy,75.1,years at birth,"DOSM Abridged Life Tables (data.gov.my life_expectancy_state, sex=both)",
+Sarawak,2021,life_expectancy,74.5,years at birth,"DOSM Abridged Life Tables (data.gov.my life_expectancy_state, sex=both)",
+Sarawak,2022,life_expectancy,74.3,years at birth,"DOSM Abridged Life Tables (data.gov.my life_expectancy_state, sex=both)",
+Sarawak,2023,life_expectancy,74.5,years at birth,"DOSM Abridged Life Tables (data.gov.my life_expectancy_state, sex=both)",
+Sarawak,2024,life_expectancy,75.0,years at birth,"DOSM Abridged Life Tables (data.gov.my life_expectancy_state, sex=both)",
+Sarawak,2025,life_expectancy,75.3,years at birth,"DOSM Abridged Life Tables (data.gov.my life_expectancy_state, sex=both)",
+Sarawak,2019,poverty_absolute_pct,9.0,% of households,"DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Sarawak,2020,poverty_absolute_pct,12.9,% of households,"DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Sarawak,2022,poverty_absolute_pct,10.8,% of households,"DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Sarawak,2024,poverty_absolute_pct,8.4,% of households,"DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Sarawak,2020,real_gdp_per_capita_rm,51985.28,"RM per person, 2015 prices","DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Sarawak,2021,real_gdp_per_capita_rm,53371.95,"RM per person, 2015 prices","DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Sarawak,2022,real_gdp_per_capita_rm,56882.49,"RM per person, 2015 prices","DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Sarawak,2023,real_gdp_per_capita_rm,56887.91,"RM per person, 2015 prices","DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Sarawak,2024,real_gdp_per_capita_rm,58863.62,"RM per person, 2015 prices","DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Sarawak,2025,real_gdp_per_capita_rm,60702.77,"RM per person, 2015 prices","DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Sarawak,2019,students_per_teacher,10.48,students per teacher (government schools),"MOE via data.gov.my enrolment_school_district and teachers_district (primary + secondary, sex=both)",
+Sarawak,2020,students_per_teacher,10.56,students per teacher (government schools),"MOE via data.gov.my enrolment_school_district and teachers_district (primary + secondary, sex=both)",
+Sarawak,2021,students_per_teacher,10.84,students per teacher (government schools),"MOE via data.gov.my enrolment_school_district and teachers_district (primary + secondary, sex=both)",
+Sarawak,2022,students_per_teacher,10.67,students per teacher (government schools),"MOE via data.gov.my enrolment_school_district and teachers_district (primary + secondary, sex=both)",
+Sarawak,2023,students_per_teacher,10.48,students per teacher (government schools),"MOE via data.gov.my enrolment_school_district and teachers_district (primary + secondary, sex=both)",
+Sarawak,2024,students_per_teacher,10.11,students per teacher (government schools),"MOE via data.gov.my enrolment_school_district and teachers_district (primary + secondary, sex=both)",
+Sarawak,2025,students_per_teacher,9.74,students per teacher (government schools),"MOE via data.gov.my enrolment_school_district and teachers_district (primary + secondary, sex=both)",
+Sarawak,2019,unemployment_rate,3.1,% of labour force,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Sarawak,2020,unemployment_rate,4.3,% of labour force,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Sarawak,2021,unemployment_rate,4.5,% of labour force,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Sarawak,2022,unemployment_rate,3.8,% of labour force,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Sarawak,2023,unemployment_rate,3.4,% of labour force,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Sarawak,2024,unemployment_rate,3.4,% of labour force,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Sarawak,2025,unemployment_rate,3.2,% of labour force,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Sarawak,2019,upper_secondary_completion,96.0,% (can exceed 100),"MOE school completion rate (data.gov.my completion_school_state, sex=both)",Completion rate as published; it can exceed 100% when students finish outside the expected age cohort or move between states.
+Sarawak,2020,upper_secondary_completion,91.8,% (can exceed 100),"MOE school completion rate (data.gov.my completion_school_state, sex=both)",Completion rate as published; it can exceed 100% when students finish outside the expected age cohort or move between states.
+Sarawak,2021,upper_secondary_completion,97.5,% (can exceed 100),"MOE school completion rate (data.gov.my completion_school_state, sex=both)",Completion rate as published; it can exceed 100% when students finish outside the expected age cohort or move between states.
+Sarawak,2022,upper_secondary_completion,98.9,% (can exceed 100),"MOE school completion rate (data.gov.my completion_school_state, sex=both)",Completion rate as published; it can exceed 100% when students finish outside the expected age cohort or move between states.
+Sarawak,2023,upper_secondary_completion,96.5,% (can exceed 100),"MOE school completion rate (data.gov.my completion_school_state, sex=both)",Completion rate as published; it can exceed 100% when students finish outside the expected age cohort or move between states.
+Sarawak,2024,upper_secondary_completion,95.9,% (can exceed 100),"MOE school completion rate (data.gov.my completion_school_state, sex=both)",Completion rate as published; it can exceed 100% when students finish outside the expected age cohort or move between states.
+Sarawak,2025,upper_secondary_completion,96.3,% (can exceed 100),"MOE school completion rate (data.gov.my completion_school_state, sex=both)",Completion rate as published; it can exceed 100% when students finish outside the expected age cohort or move between states.
+Selangor,2020,crime_assault_per_100k,60.61,"reported cases per 100,000 people","PDRM via data.gov.my crime_district (district=All, type=all)","Reported index crimes, not all crime."
+Selangor,2021,crime_assault_per_100k,54.24,"reported cases per 100,000 people","PDRM via data.gov.my crime_district (district=All, type=all)","Reported index crimes, not all crime."
+Selangor,2022,crime_assault_per_100k,40.0,"reported cases per 100,000 people","PDRM via data.gov.my crime_district (district=All, type=all)","Reported index crimes, not all crime."
+Selangor,2023,crime_assault_per_100k,40.98,"reported cases per 100,000 people","PDRM via data.gov.my crime_district (district=All, type=all)","Reported index crimes, not all crime."
+Selangor,2020,crime_property_per_100k,186.33,"reported cases per 100,000 people","PDRM via data.gov.my crime_district (district=All, type=all)","Reported index crimes, not all crime."
+Selangor,2021,crime_property_per_100k,158.27,"reported cases per 100,000 people","PDRM via data.gov.my crime_district (district=All, type=all)","Reported index crimes, not all crime."
+Selangor,2022,crime_property_per_100k,144.75,"reported cases per 100,000 people","PDRM via data.gov.my crime_district (district=All, type=all)","Reported index crimes, not all crime."
+Selangor,2023,crime_property_per_100k,149.7,"reported cases per 100,000 people","PDRM via data.gov.my crime_district (district=All, type=all)","Reported index crimes, not all crime."
+Selangor,2020,doctors_per_10k,14.39,"per 10,000 people",MOH via data.gov.my healthcare_staff,"Public-sector doctors (MOH data); private-sector doctors are not counted, so states with many private hospitals (e.g. Selangor, Pulau Pinang, Johor) look lower than they are."
+Selangor,2021,doctors_per_10k,13.83,"per 10,000 people",MOH via data.gov.my healthcare_staff,"Public-sector doctors (MOH data); private-sector doctors are not counted, so states with many private hospitals (e.g. Selangor, Pulau Pinang, Johor) look lower than they are."
+Selangor,2022,doctors_per_10k,14.71,"per 10,000 people",MOH via data.gov.my healthcare_staff,"Public-sector doctors (MOH data); private-sector doctors are not counted, so states with many private hospitals (e.g. Selangor, Pulau Pinang, Johor) look lower than they are."
+Selangor,2019,gini_coefficient,0.39,0-1 (higher = more unequal),DOSM Household Income survey (data.gov.my hh_inequality_state),
+Selangor,2022,gini_coefficient,0.36,0-1 (higher = more unequal),DOSM Household Income survey (data.gov.my hh_inequality_state),
+Selangor,2024,gini_coefficient,0.33,0-1 (higher = more unequal),DOSM Household Income survey (data.gov.my hh_inequality_state),
+Selangor,2019,hh_income_median_rm_month,8210.0,RM per month,"DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Selangor,2020,hh_income_median_rm_month,7300.0,RM per month,"DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Selangor,2022,hh_income_median_rm_month,9983.0,RM per month,"DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Selangor,2024,hh_income_median_rm_month,10726.0,RM per month,"DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Selangor,2020,hospital_beds_per_10k,8.77,"per 10,000 people","MOH via data.gov.my hospital_beds (district=All Districts, type=all)","Public-sector beds (MOH hospitals, other government hospitals and special institutions); private hospitals not included."
+Selangor,2021,hospital_beds_per_10k,10.21,"per 10,000 people","MOH via data.gov.my hospital_beds (district=All Districts, type=all)","Public-sector beds (MOH hospitals, other government hospitals and special institutions); private hospitals not included."
+Selangor,2022,hospital_beds_per_10k,10.84,"per 10,000 people","MOH via data.gov.my hospital_beds (district=All Districts, type=all)","Public-sector beds (MOH hospitals, other government hospitals and special institutions); private hospitals not included."
+Selangor,2023,hospital_beds_per_10k,11.15,"per 10,000 people","MOH via data.gov.my hospital_beds (district=All Districts, type=all)","Public-sector beds (MOH hospitals, other government hospitals and special institutions); private hospitals not included."
+Selangor,2024,hospital_beds_per_10k,11.32,"per 10,000 people","MOH via data.gov.my hospital_beds (district=All Districts, type=all)","Public-sector beds (MOH hospitals, other government hospitals and special institutions); private hospitals not included."
+Selangor,2019,households_electricity_pct,100.0,% of households,DOSM Household Income & Basic Amenities survey (data.gov.my hh_access_amenities),
+Selangor,2022,households_electricity_pct,100.0,% of households,DOSM Household Income & Basic Amenities survey (data.gov.my hh_access_amenities),
+Selangor,2024,households_electricity_pct,100.0,% of households,DOSM Household Income & Basic Amenities survey (data.gov.my hh_access_amenities),
+Selangor,2019,households_piped_water_pct,100.0,% of households,DOSM Household Income & Basic Amenities survey (data.gov.my hh_access_amenities),
+Selangor,2022,households_piped_water_pct,100.0,% of households,DOSM Household Income & Basic Amenities survey (data.gov.my hh_access_amenities),
+Selangor,2024,households_piped_water_pct,100.0,% of households,DOSM Household Income & Basic Amenities survey (data.gov.my hh_access_amenities),
+Selangor,2019,households_sanitation_pct,100.0,% of households,DOSM Household Income & Basic Amenities survey (data.gov.my hh_access_amenities),
+Selangor,2022,households_sanitation_pct,100.0,% of households,DOSM Household Income & Basic Amenities survey (data.gov.my hh_access_amenities),
+Selangor,2024,households_sanitation_pct,100.0,% of households,DOSM Household Income & Basic Amenities survey (data.gov.my hh_access_amenities),
+Selangor,2019,labour_force_participation,76.0,% of working-age population,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Selangor,2020,labour_force_participation,75.6,% of working-age population,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Selangor,2021,labour_force_participation,76.4,% of working-age population,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Selangor,2022,labour_force_participation,76.8,% of working-age population,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Selangor,2023,labour_force_participation,77.4,% of working-age population,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Selangor,2024,labour_force_participation,77.9,% of working-age population,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Selangor,2025,labour_force_participation,78.4,% of working-age population,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Selangor,2019,life_expectancy,75.7,years at birth,"DOSM Abridged Life Tables (data.gov.my life_expectancy_state, sex=both)",
+Selangor,2020,life_expectancy,77.4,years at birth,"DOSM Abridged Life Tables (data.gov.my life_expectancy_state, sex=both)",
+Selangor,2021,life_expectancy,76.4,years at birth,"DOSM Abridged Life Tables (data.gov.my life_expectancy_state, sex=both)",
+Selangor,2022,life_expectancy,76.2,years at birth,"DOSM Abridged Life Tables (data.gov.my life_expectancy_state, sex=both)",
+Selangor,2023,life_expectancy,76.4,years at birth,"DOSM Abridged Life Tables (data.gov.my life_expectancy_state, sex=both)",
+Selangor,2024,life_expectancy,77.6,years at birth,"DOSM Abridged Life Tables (data.gov.my life_expectancy_state, sex=both)",
+Selangor,2025,life_expectancy,77.9,years at birth,"DOSM Abridged Life Tables (data.gov.my life_expectancy_state, sex=both)",
+Selangor,2019,poverty_absolute_pct,1.2,% of households,"DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Selangor,2020,poverty_absolute_pct,1.7,% of households,"DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Selangor,2022,poverty_absolute_pct,1.5,% of households,"DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Selangor,2024,poverty_absolute_pct,0.9,% of households,"DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Selangor,2020,real_gdp_per_capita_rm,46723.85,"RM per person, 2015 prices","DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Selangor,2021,real_gdp_per_capita_rm,49054.52,"RM per person, 2015 prices","DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Selangor,2022,real_gdp_per_capita_rm,54630.13,"RM per person, 2015 prices","DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Selangor,2023,real_gdp_per_capita_rm,56456.48,"RM per person, 2015 prices","DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Selangor,2024,real_gdp_per_capita_rm,58800.43,"RM per person, 2015 prices","DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Selangor,2025,real_gdp_per_capita_rm,62104.51,"RM per person, 2015 prices","DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Selangor,2019,students_per_teacher,14.36,students per teacher (government schools),"MOE via data.gov.my enrolment_school_district and teachers_district (primary + secondary, sex=both)",
+Selangor,2020,students_per_teacher,14.42,students per teacher (government schools),"MOE via data.gov.my enrolment_school_district and teachers_district (primary + secondary, sex=both)",
+Selangor,2021,students_per_teacher,14.83,students per teacher (government schools),"MOE via data.gov.my enrolment_school_district and teachers_district (primary + secondary, sex=both)",
+Selangor,2022,students_per_teacher,14.72,students per teacher (government schools),"MOE via data.gov.my enrolment_school_district and teachers_district (primary + secondary, sex=both)",
+Selangor,2023,students_per_teacher,15.0,students per teacher (government schools),"MOE via data.gov.my enrolment_school_district and teachers_district (primary + secondary, sex=both)",
+Selangor,2024,students_per_teacher,14.97,students per teacher (government schools),"MOE via data.gov.my enrolment_school_district and teachers_district (primary + secondary, sex=both)",
+Selangor,2025,students_per_teacher,15.07,students per teacher (government schools),"MOE via data.gov.my enrolment_school_district and teachers_district (primary + secondary, sex=both)",
+Selangor,2019,unemployment_rate,2.9,% of labour force,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Selangor,2020,unemployment_rate,4.5,% of labour force,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Selangor,2021,unemployment_rate,4.4,% of labour force,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Selangor,2022,unemployment_rate,3.8,% of labour force,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Selangor,2023,unemployment_rate,2.7,% of labour force,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Selangor,2024,unemployment_rate,2.3,% of labour force,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Selangor,2025,unemployment_rate,2.0,% of labour force,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Selangor,2019,upper_secondary_completion,95.8,% (can exceed 100),"MOE school completion rate (data.gov.my completion_school_state, sex=both)",Completion rate as published; it can exceed 100% when students finish outside the expected age cohort or move between states.
+Selangor,2020,upper_secondary_completion,93.0,% (can exceed 100),"MOE school completion rate (data.gov.my completion_school_state, sex=both)",Completion rate as published; it can exceed 100% when students finish outside the expected age cohort or move between states.
+Selangor,2021,upper_secondary_completion,95.6,% (can exceed 100),"MOE school completion rate (data.gov.my completion_school_state, sex=both)",Completion rate as published; it can exceed 100% when students finish outside the expected age cohort or move between states.
+Selangor,2022,upper_secondary_completion,99.3,% (can exceed 100),"MOE school completion rate (data.gov.my completion_school_state, sex=both)",Completion rate as published; it can exceed 100% when students finish outside the expected age cohort or move between states.
+Selangor,2023,upper_secondary_completion,102.6,% (can exceed 100),"MOE school completion rate (data.gov.my completion_school_state, sex=both)",Completion rate as published; it can exceed 100% when students finish outside the expected age cohort or move between states.
+Selangor,2024,upper_secondary_completion,98.1,% (can exceed 100),"MOE school completion rate (data.gov.my completion_school_state, sex=both)",Completion rate as published; it can exceed 100% when students finish outside the expected age cohort or move between states.
+Selangor,2025,upper_secondary_completion,97.9,% (can exceed 100),"MOE school completion rate (data.gov.my completion_school_state, sex=both)",Completion rate as published; it can exceed 100% when students finish outside the expected age cohort or move between states.
+Terengganu,2020,crime_assault_per_100k,24.19,"reported cases per 100,000 people","PDRM via data.gov.my crime_district (district=All, type=all)","Reported index crimes, not all crime."
+Terengganu,2021,crime_assault_per_100k,19.13,"reported cases per 100,000 people","PDRM via data.gov.my crime_district (district=All, type=all)","Reported index crimes, not all crime."
+Terengganu,2022,crime_assault_per_100k,18.79,"reported cases per 100,000 people","PDRM via data.gov.my crime_district (district=All, type=all)","Reported index crimes, not all crime."
+Terengganu,2023,crime_assault_per_100k,20.42,"reported cases per 100,000 people","PDRM via data.gov.my crime_district (district=All, type=all)","Reported index crimes, not all crime."
+Terengganu,2020,crime_property_per_100k,158.43,"reported cases per 100,000 people","PDRM via data.gov.my crime_district (district=All, type=all)","Reported index crimes, not all crime."
+Terengganu,2021,crime_property_per_100k,117.02,"reported cases per 100,000 people","PDRM via data.gov.my crime_district (district=All, type=all)","Reported index crimes, not all crime."
+Terengganu,2022,crime_property_per_100k,105.68,"reported cases per 100,000 people","PDRM via data.gov.my crime_district (district=All, type=all)","Reported index crimes, not all crime."
+Terengganu,2023,crime_property_per_100k,92.86,"reported cases per 100,000 people","PDRM via data.gov.my crime_district (district=All, type=all)","Reported index crimes, not all crime."
+Terengganu,2020,doctors_per_10k,19.53,"per 10,000 people",MOH via data.gov.my healthcare_staff,"Public-sector doctors (MOH data); private-sector doctors are not counted, so states with many private hospitals (e.g. Selangor, Pulau Pinang, Johor) look lower than they are."
+Terengganu,2021,doctors_per_10k,17.45,"per 10,000 people",MOH via data.gov.my healthcare_staff,"Public-sector doctors (MOH data); private-sector doctors are not counted, so states with many private hospitals (e.g. Selangor, Pulau Pinang, Johor) look lower than they are."
+Terengganu,2022,doctors_per_10k,17.86,"per 10,000 people",MOH via data.gov.my healthcare_staff,"Public-sector doctors (MOH data); private-sector doctors are not counted, so states with many private hospitals (e.g. Selangor, Pulau Pinang, Johor) look lower than they are."
+Terengganu,2019,gini_coefficient,0.34,0-1 (higher = more unequal),DOSM Household Income survey (data.gov.my hh_inequality_state),
+Terengganu,2022,gini_coefficient,0.33,0-1 (higher = more unequal),DOSM Household Income survey (data.gov.my hh_inequality_state),
+Terengganu,2024,gini_coefficient,0.26,0-1 (higher = more unequal),DOSM Household Income survey (data.gov.my hh_inequality_state),
+Terengganu,2019,hh_income_median_rm_month,5545.0,RM per month,"DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Terengganu,2020,hh_income_median_rm_month,4790.0,RM per month,"DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Terengganu,2022,hh_income_median_rm_month,5878.0,RM per month,"DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Terengganu,2024,hh_income_median_rm_month,6627.0,RM per month,"DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Terengganu,2020,hospital_beds_per_10k,14.79,"per 10,000 people","MOH via data.gov.my hospital_beds (district=All Districts, type=all)","Public-sector beds (MOH hospitals, other government hospitals and special institutions); private hospitals not included."
+Terengganu,2021,hospital_beds_per_10k,14.71,"per 10,000 people","MOH via data.gov.my hospital_beds (district=All Districts, type=all)","Public-sector beds (MOH hospitals, other government hospitals and special institutions); private hospitals not included."
+Terengganu,2022,hospital_beds_per_10k,14.58,"per 10,000 people","MOH via data.gov.my hospital_beds (district=All Districts, type=all)","Public-sector beds (MOH hospitals, other government hospitals and special institutions); private hospitals not included."
+Terengganu,2023,hospital_beds_per_10k,15.21,"per 10,000 people","MOH via data.gov.my hospital_beds (district=All Districts, type=all)","Public-sector beds (MOH hospitals, other government hospitals and special institutions); private hospitals not included."
+Terengganu,2024,hospital_beds_per_10k,16.0,"per 10,000 people","MOH via data.gov.my hospital_beds (district=All Districts, type=all)","Public-sector beds (MOH hospitals, other government hospitals and special institutions); private hospitals not included."
+Terengganu,2019,households_electricity_pct,100.0,% of households,DOSM Household Income & Basic Amenities survey (data.gov.my hh_access_amenities),
+Terengganu,2022,households_electricity_pct,100.0,% of households,DOSM Household Income & Basic Amenities survey (data.gov.my hh_access_amenities),
+Terengganu,2024,households_electricity_pct,100.0,% of households,DOSM Household Income & Basic Amenities survey (data.gov.my hh_access_amenities),
+Terengganu,2019,households_piped_water_pct,96.2,% of households,DOSM Household Income & Basic Amenities survey (data.gov.my hh_access_amenities),
+Terengganu,2022,households_piped_water_pct,98.5,% of households,DOSM Household Income & Basic Amenities survey (data.gov.my hh_access_amenities),
+Terengganu,2024,households_piped_water_pct,99.9,% of households,DOSM Household Income & Basic Amenities survey (data.gov.my hh_access_amenities),
+Terengganu,2019,households_sanitation_pct,100.0,% of households,DOSM Household Income & Basic Amenities survey (data.gov.my hh_access_amenities),
+Terengganu,2022,households_sanitation_pct,100.0,% of households,DOSM Household Income & Basic Amenities survey (data.gov.my hh_access_amenities),
+Terengganu,2024,households_sanitation_pct,100.0,% of households,DOSM Household Income & Basic Amenities survey (data.gov.my hh_access_amenities),
+Terengganu,2019,labour_force_participation,61.1,% of working-age population,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Terengganu,2020,labour_force_participation,60.2,% of working-age population,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Terengganu,2021,labour_force_participation,59.4,% of working-age population,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Terengganu,2022,labour_force_participation,59.8,% of working-age population,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Terengganu,2023,labour_force_participation,60.0,% of working-age population,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Terengganu,2024,labour_force_participation,60.7,% of working-age population,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Terengganu,2025,labour_force_participation,60.8,% of working-age population,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Terengganu,2019,life_expectancy,72.2,years at birth,"DOSM Abridged Life Tables (data.gov.my life_expectancy_state, sex=both)",
+Terengganu,2020,life_expectancy,71.7,years at birth,"DOSM Abridged Life Tables (data.gov.my life_expectancy_state, sex=both)",
+Terengganu,2021,life_expectancy,71.3,years at birth,"DOSM Abridged Life Tables (data.gov.my life_expectancy_state, sex=both)",
+Terengganu,2022,life_expectancy,71.0,years at birth,"DOSM Abridged Life Tables (data.gov.my life_expectancy_state, sex=both)",
+Terengganu,2023,life_expectancy,71.1,years at birth,"DOSM Abridged Life Tables (data.gov.my life_expectancy_state, sex=both)",
+Terengganu,2024,life_expectancy,72.0,years at birth,"DOSM Abridged Life Tables (data.gov.my life_expectancy_state, sex=both)",
+Terengganu,2025,life_expectancy,72.6,years at birth,"DOSM Abridged Life Tables (data.gov.my life_expectancy_state, sex=both)",
+Terengganu,2019,poverty_absolute_pct,6.1,% of households,"DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Terengganu,2020,poverty_absolute_pct,12.0,% of households,"DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Terengganu,2022,poverty_absolute_pct,6.2,% of households,"DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Terengganu,2024,poverty_absolute_pct,5.8,% of households,"DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Terengganu,2020,real_gdp_per_capita_rm,29575.46,"RM per person, 2015 prices","DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Terengganu,2021,real_gdp_per_capita_rm,30098.14,"RM per person, 2015 prices","DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Terengganu,2022,real_gdp_per_capita_rm,31479.72,"RM per person, 2015 prices","DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Terengganu,2023,real_gdp_per_capita_rm,31614.88,"RM per person, 2015 prices","DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Terengganu,2024,real_gdp_per_capita_rm,32441.01,"RM per person, 2015 prices","DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Terengganu,2025,real_gdp_per_capita_rm,32586.78,"RM per person, 2015 prices","DOSM via data.gov.my (hh_income_state, hh_poverty_state, gdp_state_real_supply, population_state); see malaysia_state_context_timeseries.csv",
+Terengganu,2019,students_per_teacher,9.87,students per teacher (government schools),"MOE via data.gov.my enrolment_school_district and teachers_district (primary + secondary, sex=both)",
+Terengganu,2020,students_per_teacher,9.94,students per teacher (government schools),"MOE via data.gov.my enrolment_school_district and teachers_district (primary + secondary, sex=both)",
+Terengganu,2021,students_per_teacher,10.41,students per teacher (government schools),"MOE via data.gov.my enrolment_school_district and teachers_district (primary + secondary, sex=both)",
+Terengganu,2022,students_per_teacher,10.33,students per teacher (government schools),"MOE via data.gov.my enrolment_school_district and teachers_district (primary + secondary, sex=both)",
+Terengganu,2023,students_per_teacher,10.63,students per teacher (government schools),"MOE via data.gov.my enrolment_school_district and teachers_district (primary + secondary, sex=both)",
+Terengganu,2024,students_per_teacher,10.77,students per teacher (government schools),"MOE via data.gov.my enrolment_school_district and teachers_district (primary + secondary, sex=both)",
+Terengganu,2025,students_per_teacher,10.87,students per teacher (government schools),"MOE via data.gov.my enrolment_school_district and teachers_district (primary + secondary, sex=both)",
+Terengganu,2019,unemployment_rate,3.5,% of labour force,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Terengganu,2020,unemployment_rate,4.2,% of labour force,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Terengganu,2021,unemployment_rate,4.1,% of labour force,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Terengganu,2022,unemployment_rate,3.5,% of labour force,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Terengganu,2023,unemployment_rate,3.4,% of labour force,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Terengganu,2024,unemployment_rate,3.1,% of labour force,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Terengganu,2025,unemployment_rate,2.8,% of labour force,"DOSM Labour Force Survey, annual, by state (data.gov.my lfs_state_sex, sex=both)",
+Terengganu,2019,upper_secondary_completion,99.9,% (can exceed 100),"MOE school completion rate (data.gov.my completion_school_state, sex=both)",Completion rate as published; it can exceed 100% when students finish outside the expected age cohort or move between states.
+Terengganu,2020,upper_secondary_completion,96.1,% (can exceed 100),"MOE school completion rate (data.gov.my completion_school_state, sex=both)",Completion rate as published; it can exceed 100% when students finish outside the expected age cohort or move between states.
+Terengganu,2021,upper_secondary_completion,100.5,% (can exceed 100),"MOE school completion rate (data.gov.my completion_school_state, sex=both)",Completion rate as published; it can exceed 100% when students finish outside the expected age cohort or move between states.
+Terengganu,2022,upper_secondary_completion,99.0,% (can exceed 100),"MOE school completion rate (data.gov.my completion_school_state, sex=both)",Completion rate as published; it can exceed 100% when students finish outside the expected age cohort or move between states.
+Terengganu,2023,upper_secondary_completion,101.5,% (can exceed 100),"MOE school completion rate (data.gov.my completion_school_state, sex=both)",Completion rate as published; it can exceed 100% when students finish outside the expected age cohort or move between states.
+Terengganu,2024,upper_secondary_completion,96.3,% (can exceed 100),"MOE school completion rate (data.gov.my completion_school_state, sex=both)",Completion rate as published; it can exceed 100% when students finish outside the expected age cohort or move between states.
+Terengganu,2025,upper_secondary_completion,97.3,% (can exceed 100),"MOE school completion rate (data.gov.my completion_school_state, sex=both)",Completion rate as published; it can exceed 100% when students finish outside the expected age cohort or move between states.

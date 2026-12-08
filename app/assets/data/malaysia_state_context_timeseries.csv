@@ -1,0 +1,391 @@
+state,year,indicator,value
+Johor,2019,hh_income_mean_rm_month,8013
+Johor,2020,hh_income_mean_rm_month,7264
+Johor,2022,hh_income_mean_rm_month,8517
+Johor,2024,hh_income_mean_rm_month,9484
+Johor,2019,hh_income_median_rm_month,6427
+Johor,2020,hh_income_median_rm_month,5690
+Johor,2022,hh_income_median_rm_month,6879
+Johor,2024,hh_income_median_rm_month,7712
+Johor,2020,population_thousand,4009.7
+Johor,2021,population_thousand,4020.0
+Johor,2022,population_thousand,4028.3
+Johor,2023,population_thousand,4100.9
+Johor,2019,poverty_absolute_pct,3.9
+Johor,2020,poverty_absolute_pct,5.9
+Johor,2022,poverty_absolute_pct,4.6
+Johor,2024,poverty_absolute_pct,2.5
+Johor,2019,poverty_hardcore_pct,0.2
+Johor,2020,poverty_hardcore_pct,0.6
+Johor,2022,poverty_hardcore_pct,0.1
+Johor,2024,poverty_hardcore_pct,0.01
+Johor,2019,poverty_relative_pct,15.3
+Johor,2020,poverty_relative_pct,13.9
+Johor,2022,poverty_relative_pct,15.9
+Johor,2024,poverty_relative_pct,13.7
+Johor,2020,real_gdp_2015prices_rm_mil,128073.564
+Johor,2021,real_gdp_2015prices_rm_mil,131242.981
+Johor,2022,real_gdp_2015prices_rm_mil,142369.692
+Johor,2023,real_gdp_2015prices_rm_mil,148710.224
+Johor,2024,real_gdp_2015prices_rm_mil,158348.264
+Johor,2025,real_gdp_2015prices_rm_mil,170947.488
+Kedah,2019,hh_income_mean_rm_month,5522
+Kedah,2020,hh_income_mean_rm_month,5005
+Kedah,2022,hh_income_mean_rm_month,5550
+Kedah,2024,hh_income_mean_rm_month,5793
+Kedah,2019,hh_income_median_rm_month,4325
+Kedah,2020,hh_income_median_rm_month,3829
+Kedah,2022,hh_income_median_rm_month,4402
+Kedah,2024,hh_income_median_rm_month,4895
+Kedah,2020,population_thousand,2131.4
+Kedah,2021,population_thousand,2151.7
+Kedah,2022,population_thousand,2163.1
+Kedah,2023,population_thousand,2187.5
+Kedah,2019,poverty_absolute_pct,8.8
+Kedah,2020,poverty_absolute_pct,12.7
+Kedah,2022,poverty_absolute_pct,9.0
+Kedah,2024,poverty_absolute_pct,8.4
+Kedah,2019,poverty_hardcore_pct,0.5
+Kedah,2020,poverty_hardcore_pct,1.5
+Kedah,2022,poverty_hardcore_pct,0.3
+Kedah,2024,poverty_hardcore_pct,0.08
+Kedah,2019,poverty_relative_pct,10.9
+Kedah,2020,poverty_relative_pct,10.0
+Kedah,2022,poverty_relative_pct,11.9
+Kedah,2024,poverty_relative_pct,13.4
+Kedah,2020,real_gdp_2015prices_rm_mil,46042.458
+Kedah,2021,real_gdp_2015prices_rm_mil,47505.068
+Kedah,2022,real_gdp_2015prices_rm_mil,50982.123
+Kedah,2023,real_gdp_2015prices_rm_mil,51897.111
+Kedah,2024,real_gdp_2015prices_rm_mil,54101.506
+Kedah,2025,real_gdp_2015prices_rm_mil,56303.087
+Kelantan,2019,hh_income_mean_rm_month,4874
+Kelantan,2020,hh_income_mean_rm_month,4411
+Kelantan,2022,hh_income_mean_rm_month,4885
+Kelantan,2024,hh_income_mean_rm_month,5265
+Kelantan,2019,hh_income_median_rm_month,3563
+Kelantan,2020,hh_income_median_rm_month,3010
+Kelantan,2022,hh_income_median_rm_month,3614
+Kelantan,2024,hh_income_median_rm_month,4083
+Kelantan,2020,population_thousand,1792.5
+Kelantan,2021,population_thousand,1812.3
+Kelantan,2022,population_thousand,1830.6
+Kelantan,2023,population_thousand,1857.6
+Kelantan,2019,poverty_absolute_pct,12.4
+Kelantan,2020,poverty_absolute_pct,21.2
+Kelantan,2022,poverty_absolute_pct,13.2
+Kelantan,2024,poverty_absolute_pct,11.5
+Kelantan,2019,poverty_hardcore_pct,1.0
+Kelantan,2020,poverty_hardcore_pct,4.1
+Kelantan,2022,poverty_hardcore_pct,0.8
+Kelantan,2024,poverty_hardcore_pct,0.11
+Kelantan,2019,poverty_relative_pct,9.9
+Kelantan,2020,poverty_relative_pct,11.4
+Kelantan,2022,poverty_relative_pct,12.2
+Kelantan,2024,poverty_relative_pct,10.8
+Kelantan,2020,real_gdp_2015prices_rm_mil,25187.708
+Kelantan,2021,real_gdp_2015prices_rm_mil,25781.895
+Kelantan,2022,real_gdp_2015prices_rm_mil,26934.566
+Kelantan,2023,real_gdp_2015prices_rm_mil,27674.208
+Kelantan,2024,real_gdp_2015prices_rm_mil,28599.018
+Kelantan,2025,real_gdp_2015prices_rm_mil,29775.762
+Melaka,2019,hh_income_mean_rm_month,7741
+Melaka,2020,hh_income_mean_rm_month,7186
+Melaka,2022,hh_income_mean_rm_month,8057
+Melaka,2024,hh_income_mean_rm_month,8686
+Melaka,2019,hh_income_median_rm_month,6054
+Melaka,2020,hh_income_median_rm_month,5447
+Melaka,2022,hh_income_median_rm_month,6210
+Melaka,2024,hh_income_median_rm_month,6891
+Melaka,2020,population_thousand,998.4
+Melaka,2021,population_thousand,1004.5
+Melaka,2022,population_thousand,1008.6
+Melaka,2023,population_thousand,1027.5
+Melaka,2019,poverty_absolute_pct,3.9
+Melaka,2020,poverty_absolute_pct,6.1
+Melaka,2022,poverty_absolute_pct,4.2
+Melaka,2024,poverty_absolute_pct,3.0
+Melaka,2019,poverty_hardcore_pct,0.3
+Melaka,2020,poverty_hardcore_pct,1.1
+Melaka,2022,poverty_hardcore_pct,0.1
+Melaka,2024,poverty_hardcore_pct,0.0
+Melaka,2019,poverty_relative_pct,17.0
+Melaka,2020,poverty_relative_pct,14.4
+Melaka,2022,poverty_relative_pct,13.2
+Melaka,2024,poverty_relative_pct,10.3
+Melaka,2020,real_gdp_2015prices_rm_mil,41030.449
+Melaka,2021,real_gdp_2015prices_rm_mil,41871.632
+Melaka,2022,real_gdp_2015prices_rm_mil,45579.035
+Melaka,2023,real_gdp_2015prices_rm_mil,46867.46
+Melaka,2024,real_gdp_2015prices_rm_mil,48844.201
+Melaka,2025,real_gdp_2015prices_rm_mil,50286.011
+Negeri Sembilan,2019,hh_income_mean_rm_month,6707
+Negeri Sembilan,2020,hh_income_mean_rm_month,6184
+Negeri Sembilan,2022,hh_income_mean_rm_month,6788
+Negeri Sembilan,2024,hh_income_mean_rm_month,7305
+Negeri Sembilan,2019,hh_income_median_rm_month,5005
+Negeri Sembilan,2020,hh_income_median_rm_month,4478
+Negeri Sembilan,2022,hh_income_median_rm_month,5226
+Negeri Sembilan,2024,hh_income_median_rm_month,5591
+Negeri Sembilan,2020,population_thousand,1200.0
+Negeri Sembilan,2021,population_thousand,1204.2
+Negeri Sembilan,2022,population_thousand,1207.9
+Negeri Sembilan,2023,population_thousand,1224.3
+Negeri Sembilan,2019,poverty_absolute_pct,4.3
+Negeri Sembilan,2020,poverty_absolute_pct,6.5
+Negeri Sembilan,2022,poverty_absolute_pct,4.4
+Negeri Sembilan,2024,poverty_absolute_pct,4.0
+Negeri Sembilan,2019,poverty_hardcore_pct,0.4
+Negeri Sembilan,2020,poverty_hardcore_pct,1.2
+Negeri Sembilan,2022,poverty_hardcore_pct,0.1
+Negeri Sembilan,2024,poverty_hardcore_pct,0.0
+Negeri Sembilan,2019,poverty_relative_pct,11.6
+Negeri Sembilan,2020,poverty_relative_pct,10.5
+Negeri Sembilan,2022,poverty_relative_pct,13.3
+Negeri Sembilan,2024,poverty_relative_pct,11.9
+Negeri Sembilan,2020,real_gdp_2015prices_rm_mil,46336.101
+Negeri Sembilan,2021,real_gdp_2015prices_rm_mil,47787.092
+Negeri Sembilan,2022,real_gdp_2015prices_rm_mil,50939.264
+Negeri Sembilan,2023,real_gdp_2015prices_rm_mil,51927.126
+Negeri Sembilan,2024,real_gdp_2015prices_rm_mil,54335.264
+Negeri Sembilan,2025,real_gdp_2015prices_rm_mil,55767.291
+Pahang,2019,hh_income_mean_rm_month,5667
+Pahang,2020,hh_income_mean_rm_month,5144
+Pahang,2022,hh_income_mean_rm_month,5777
+Pahang,2024,hh_income_mean_rm_month,6066
+Pahang,2019,hh_income_median_rm_month,4440
+Pahang,2020,hh_income_median_rm_month,4033
+Pahang,2022,hh_income_median_rm_month,4753
+Pahang,2024,hh_income_median_rm_month,4975
+Pahang,2020,population_thousand,1591.3
+Pahang,2021,population_thousand,1601.5
+Pahang,2022,population_thousand,1614.3
+Pahang,2023,population_thousand,1642.7
+Pahang,2019,poverty_absolute_pct,4.3
+Pahang,2020,poverty_absolute_pct,8.8
+Pahang,2022,poverty_absolute_pct,6.3
+Pahang,2024,poverty_absolute_pct,5.9
+Pahang,2019,poverty_hardcore_pct,0.1
+Pahang,2020,poverty_hardcore_pct,1.0
+Pahang,2022,poverty_hardcore_pct,0.1
+Pahang,2024,poverty_hardcore_pct,0.03
+Pahang,2019,poverty_relative_pct,6.0
+Pahang,2020,poverty_relative_pct,7.3
+Pahang,2022,poverty_relative_pct,7.7
+Pahang,2024,poverty_relative_pct,6.8
+Pahang,2020,real_gdp_2015prices_rm_mil,54885.462
+Pahang,2021,real_gdp_2015prices_rm_mil,55440.104
+Pahang,2022,real_gdp_2015prices_rm_mil,61746.204
+Pahang,2023,real_gdp_2015prices_rm_mil,64995.276
+Pahang,2024,real_gdp_2015prices_rm_mil,68754.028
+Pahang,2025,real_gdp_2015prices_rm_mil,70962.277
+Perak,2019,hh_income_mean_rm_month,5645
+Perak,2020,hh_income_mean_rm_month,5081
+Perak,2022,hh_income_mean_rm_month,5779
+Perak,2024,hh_income_mean_rm_month,6173
+Perak,2019,hh_income_median_rm_month,4273
+Perak,2020,hh_income_median_rm_month,3759
+Perak,2022,hh_income_median_rm_month,4494
+Perak,2024,hh_income_median_rm_month,4687
+Perak,2020,population_thousand,2496.0
+Perak,2021,population_thousand,2515.8
+Perak,2022,population_thousand,2514.4
+Perak,2023,population_thousand,2540.4
+Perak,2019,poverty_absolute_pct,7.3
+Perak,2020,poverty_absolute_pct,11.4
+Perak,2022,poverty_absolute_pct,7.5
+Perak,2024,poverty_absolute_pct,6.9
+Perak,2019,poverty_hardcore_pct,0.5
+Perak,2020,poverty_hardcore_pct,1.5
+Perak,2022,poverty_hardcore_pct,0.2
+Perak,2024,poverty_hardcore_pct,0.06
+Perak,2019,poverty_relative_pct,11.3
+Perak,2020,poverty_relative_pct,11.1
+Perak,2022,poverty_relative_pct,13.5
+Perak,2024,poverty_relative_pct,11.4
+Perak,2020,real_gdp_2015prices_rm_mil,74263.987
+Perak,2021,real_gdp_2015prices_rm_mil,76900.997
+Perak,2022,real_gdp_2015prices_rm_mil,80426.886
+Perak,2023,real_gdp_2015prices_rm_mil,82689.048
+Perak,2024,real_gdp_2015prices_rm_mil,86619.938
+Perak,2025,real_gdp_2015prices_rm_mil,91529.379
+Perlis,2019,hh_income_mean_rm_month,5476
+Perlis,2020,hh_income_mean_rm_month,4971
+Perlis,2022,hh_income_mean_rm_month,5664
+Perlis,2024,hh_income_mean_rm_month,5996
+Perlis,2019,hh_income_median_rm_month,4594
+Perlis,2020,hh_income_median_rm_month,4043
+Perlis,2022,hh_income_median_rm_month,4713
+Perlis,2024,hh_income_median_rm_month,4950
+Perlis,2020,population_thousand,284.9
+Perlis,2021,population_thousand,287.6
+Perlis,2022,population_thousand,289.8
+Perlis,2023,population_thousand,292.7
+Perlis,2019,poverty_absolute_pct,3.9
+Perlis,2020,poverty_absolute_pct,9.9
+Perlis,2022,poverty_absolute_pct,4.0
+Perlis,2024,poverty_absolute_pct,3.6
+Perlis,2019,poverty_hardcore_pct,0.3
+Perlis,2020,poverty_hardcore_pct,1.4
+Perlis,2022,poverty_hardcore_pct,0.1
+Perlis,2024,poverty_hardcore_pct,0.0
+Perlis,2019,poverty_relative_pct,12.0
+Perlis,2020,poverty_relative_pct,14.3
+Perlis,2022,poverty_relative_pct,12.6
+Perlis,2024,poverty_relative_pct,11.3
+Perlis,2020,real_gdp_2015prices_rm_mil,5785.067
+Perlis,2021,real_gdp_2015prices_rm_mil,5866.65
+Perlis,2022,real_gdp_2015prices_rm_mil,6209.957
+Perlis,2023,real_gdp_2015prices_rm_mil,6344.468
+Perlis,2024,real_gdp_2015prices_rm_mil,6544.734
+Perlis,2025,real_gdp_2015prices_rm_mil,6675.575
+Pulau Pinang,2019,hh_income_mean_rm_month,7774
+Pulau Pinang,2020,hh_income_mean_rm_month,6850
+Pulau Pinang,2022,hh_income_mean_rm_month,8267
+Pulau Pinang,2024,hh_income_mean_rm_month,9152
+Pulau Pinang,2019,hh_income_median_rm_month,6169
+Pulau Pinang,2020,hh_income_median_rm_month,5474
+Pulau Pinang,2022,hh_income_median_rm_month,6502
+Pulau Pinang,2024,hh_income_median_rm_month,7386
+Pulau Pinang,2020,population_thousand,1740.4
+Pulau Pinang,2021,population_thousand,1740.0
+Pulau Pinang,2022,population_thousand,1740.9
+Pulau Pinang,2023,population_thousand,1771.6
+Pulau Pinang,2019,poverty_absolute_pct,1.9
+Pulau Pinang,2020,poverty_absolute_pct,3.3
+Pulau Pinang,2022,poverty_absolute_pct,2.0
+Pulau Pinang,2024,poverty_absolute_pct,1.9
+Pulau Pinang,2019,poverty_hardcore_pct,0.1
+Pulau Pinang,2020,poverty_hardcore_pct,0.3
+Pulau Pinang,2022,poverty_hardcore_pct,0.1
+Pulau Pinang,2024,poverty_hardcore_pct,0.03
+Pulau Pinang,2019,poverty_relative_pct,13.2
+Pulau Pinang,2020,poverty_relative_pct,12.2
+Pulau Pinang,2022,poverty_relative_pct,15.3
+Pulau Pinang,2024,poverty_relative_pct,15.1
+Pulau Pinang,2020,real_gdp_2015prices_rm_mil,92690.682
+Pulau Pinang,2021,real_gdp_2015prices_rm_mil,99123.944
+Pulau Pinang,2022,real_gdp_2015prices_rm_mil,112281.052
+Pulau Pinang,2023,real_gdp_2015prices_rm_mil,115983.459
+Pulau Pinang,2024,real_gdp_2015prices_rm_mil,121437.238
+Pulau Pinang,2025,real_gdp_2015prices_rm_mil,130283.385
+Sabah,2019,hh_income_mean_rm_month,5745
+Sabah,2020,hh_income_mean_rm_month,5215
+Sabah,2022,hh_income_mean_rm_month,6171
+Sabah,2024,hh_income_mean_rm_month,6498
+Sabah,2019,hh_income_median_rm_month,4235
+Sabah,2020,hh_income_median_rm_month,3773
+Sabah,2022,hh_income_median_rm_month,4577
+Sabah,2024,hh_income_median_rm_month,4890
+Sabah,2020,population_thousand,3418.8
+Sabah,2021,population_thousand,3412.6
+Sabah,2022,population_thousand,3414.9
+Sabah,2023,population_thousand,3592.8
+Sabah,2019,poverty_absolute_pct,19.5
+Sabah,2020,poverty_absolute_pct,25.3
+Sabah,2022,poverty_absolute_pct,19.7
+Sabah,2024,poverty_absolute_pct,17.7
+Sabah,2019,poverty_hardcore_pct,1.5
+Sabah,2020,poverty_hardcore_pct,2.7
+Sabah,2022,poverty_hardcore_pct,1.2
+Sabah,2024,poverty_hardcore_pct,0.73
+Sabah,2019,poverty_relative_pct,14.7
+Sabah,2020,poverty_relative_pct,13.2
+Sabah,2022,poverty_relative_pct,14.5
+Sabah,2024,poverty_relative_pct,14.2
+Sabah,2020,real_gdp_2015prices_rm_mil,77840.052
+Sabah,2021,real_gdp_2015prices_rm_mil,79000.069
+Sabah,2022,real_gdp_2015prices_rm_mil,82106.428
+Sabah,2023,real_gdp_2015prices_rm_mil,83470.946
+Sabah,2024,real_gdp_2015prices_rm_mil,84506.014
+Sabah,2025,real_gdp_2015prices_rm_mil,88773.954
+Sarawak,2019,hh_income_mean_rm_month,5959
+Sarawak,2020,hh_income_mean_rm_month,5087
+Sarawak,2022,hh_income_mean_rm_month,6457
+Sarawak,2024,hh_income_mean_rm_month,6947
+Sarawak,2019,hh_income_median_rm_month,4544
+Sarawak,2020,hh_income_median_rm_month,3831
+Sarawak,2022,hh_income_median_rm_month,4978
+Sarawak,2024,hh_income_median_rm_month,5504
+Sarawak,2020,population_thousand,2453.7
+Sarawak,2021,population_thousand,2465.6
+Sarawak,2022,population_thousand,2473.5
+Sarawak,2023,population_thousand,2509.5
+Sarawak,2019,poverty_absolute_pct,9.0
+Sarawak,2020,poverty_absolute_pct,12.9
+Sarawak,2022,poverty_absolute_pct,10.8
+Sarawak,2024,poverty_absolute_pct,8.4
+Sarawak,2019,poverty_hardcore_pct,0.4
+Sarawak,2020,poverty_hardcore_pct,0.9
+Sarawak,2022,poverty_hardcore_pct,0.4
+Sarawak,2024,poverty_hardcore_pct,0.11
+Sarawak,2019,poverty_relative_pct,15.2
+Sarawak,2020,poverty_relative_pct,12.3
+Sarawak,2022,poverty_relative_pct,16.2
+Sarawak,2024,poverty_relative_pct,14.6
+Sarawak,2020,real_gdp_2015prices_rm_mil,127556.288
+Sarawak,2021,real_gdp_2015prices_rm_mil,131593.878
+Sarawak,2022,real_gdp_2015prices_rm_mil,140698.831
+Sarawak,2023,real_gdp_2015prices_rm_mil,142760.202
+Sarawak,2024,real_gdp_2015prices_rm_mil,148189.153
+Sarawak,2025,real_gdp_2015prices_rm_mil,153511.242
+Selangor,2019,hh_income_mean_rm_month,10827
+Selangor,2020,hh_income_mean_rm_month,9668
+Selangor,2022,hh_income_mean_rm_month,12233
+Selangor,2024,hh_income_mean_rm_month,13296
+Selangor,2019,hh_income_median_rm_month,8210
+Selangor,2020,hh_income_median_rm_month,7300
+Selangor,2022,hh_income_median_rm_month,9983
+Selangor,2024,hh_income_median_rm_month,10726
+Selangor,2020,population_thousand,6994.4
+Selangor,2021,population_thousand,7014.7
+Selangor,2022,population_thousand,7050.3
+Selangor,2023,population_thousand,7205.3
+Selangor,2019,poverty_absolute_pct,1.2
+Selangor,2020,poverty_absolute_pct,1.7
+Selangor,2022,poverty_absolute_pct,1.5
+Selangor,2024,poverty_absolute_pct,0.9
+Selangor,2019,poverty_hardcore_pct,0.2
+Selangor,2020,poverty_hardcore_pct,0.3
+Selangor,2022,poverty_hardcore_pct,0.0
+Selangor,2024,poverty_hardcore_pct,0.0
+Selangor,2019,poverty_relative_pct,15.3
+Selangor,2020,poverty_relative_pct,13.9
+Selangor,2022,poverty_relative_pct,14.2
+Selangor,2024,poverty_relative_pct,8.5
+Selangor,2020,real_gdp_2015prices_rm_mil,326805.3
+Selangor,2021,real_gdp_2015prices_rm_mil,344102.741
+Selangor,2022,real_gdp_2015prices_rm_mil,385158.798
+Selangor,2023,real_gdp_2015prices_rm_mil,406785.848
+Selangor,2024,real_gdp_2015prices_rm_mil,432929.901
+Selangor,2025,real_gdp_2015prices_rm_mil,460113.648
+Terengganu,2019,hh_income_mean_rm_month,6815
+Terengganu,2020,hh_income_mean_rm_month,6051
+Terengganu,2022,hh_income_mean_rm_month,7248
+Terengganu,2024,hh_income_mean_rm_month,7627
+Terengganu,2019,hh_income_median_rm_month,5545
+Terengganu,2020,hh_income_median_rm_month,4790
+Terengganu,2022,hh_income_median_rm_month,5878
+Terengganu,2024,hh_income_median_rm_month,6627
+Terengganu,2020,population_thousand,1149.4
+Terengganu,2021,population_thousand,1170.7
+Terengganu,2022,population_thousand,1186.6
+Terengganu,2023,population_thousand,1209.4
+Terengganu,2019,poverty_absolute_pct,6.1
+Terengganu,2020,poverty_absolute_pct,12.0
+Terengganu,2022,poverty_absolute_pct,6.2
+Terengganu,2024,poverty_absolute_pct,5.8
+Terengganu,2019,poverty_hardcore_pct,0.3
+Terengganu,2020,poverty_hardcore_pct,1.1
+Terengganu,2022,poverty_hardcore_pct,0.2
+Terengganu,2024,poverty_hardcore_pct,0.08
+Terengganu,2019,poverty_relative_pct,8.2
+Terengganu,2020,poverty_relative_pct,10.7
+Terengganu,2022,poverty_relative_pct,6.9
+Terengganu,2024,poverty_relative_pct,9.9
+Terengganu,2020,real_gdp_2015prices_rm_mil,33994.032
+Terengganu,2021,real_gdp_2015prices_rm_mil,35235.898
+Terengganu,2022,real_gdp_2015prices_rm_mil,37353.84
+Terengganu,2023,real_gdp_2015prices_rm_mil,38235.038
+Terengganu,2024,real_gdp_2015prices_rm_mil,39951.104
+Terengganu,2025,real_gdp_2015prices_rm_mil,40596.613

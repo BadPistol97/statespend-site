@@ -1,0 +1,88 @@
+state,year,population_thousand,exp_total_rm_mil,exp_operating_rm_mil,exp_development_rm_mil,rev_total_rm_mil,surplus_deficit_rm_mil,exp_per_capita_rm,exp_operating_per_capita_rm,exp_development_per_capita_rm,rev_per_capita_rm,surplus_deficit_per_capita_rm,population_source
+Johor,2025,4204.1,2529.25,1449.25,1080.0,2676.6,147.35,602,345,257,637,35,DOSM Current Population Estimates 2026
+Johor,2024,4184.4,2014.78,1287.04,727.74,2110.16,95.38,481,308,174,504,23,DOSM Current Population Estimates 2025
+Johor,2023,4100.9,1840.09,1210.97,629.12,1936.14,96.05,449,295,153,472,23,DOSM population_state (data.gov.my)
+Kedah,2025,2227.1,1015.24,699.71,315.53,816.6,-198.64,456,314,142,367,-89,DOSM Current Population Estimates 2026
+Kedah,2024,2217.1,972.59,678.22,294.37,769.53,-203.06,439,306,133,347,-92,DOSM Current Population Estimates 2025
+Kedah,2023,2187.5,900.1,641.7,258.4,629.04,-271.06,411,293,118,288,-124,DOSM population_state (data.gov.my)
+Kelantan,2025,1906.9,1017.08,840.98,176.1,885.4,-131.68,533,441,92,464,-69,DOSM Current Population Estimates 2026
+Kelantan,2024,1887.9,1097.96,854.95,243.01,907.89,-190.07,582,453,129,481,-101,DOSM Current Population Estimates 2025
+Kelantan,2023,1857.6,1087.93,862.35,225.58,824.7,-263.23,586,464,121,444,-142,DOSM population_state (data.gov.my)
+Melaka,2024,1046.7,519.35,435.37,83.98,490.27,-29.08,496,416,80,468,-28,DOSM Current Population Estimates 2025
+Melaka,2023,1027.5,487.43,406.79,80.64,427.52,-59.91,474,396,78,416,-58,DOSM population_state (data.gov.my)
+Negeri Sembilan,2024,1239.5,591.9,464.67,127.23,636.17,44.27,478,375,103,513,36,DOSM Current Population Estimates 2025
+Negeri Sembilan,2023,1224.3,573.36,453.88,119.48,541.43,-31.93,468,371,98,442,-26,DOSM population_state (data.gov.my)
+Pahang,2025,1676.8,1348.69,1077.91,270.78,1212.88,-135.81,804,643,161,723,-81,DOSM Current Population Estimates 2026
+Pahang,2024,1667.7,1326.23,1055.35,270.88,1220.76,-105.47,795,633,162,732,-63,DOSM Current Population Estimates 2025
+Pahang,2023,1642.7,1274.7,1081.86,192.84,1306.38,31.68,776,659,117,795,19,DOSM population_state (data.gov.my)
+Perak,2025,2573.8,1454.85,930.57,524.28,1494.03,39.18,565,362,204,580,15,DOSM Current Population Estimates 2026
+Perak,2024,2569.4,1303.97,842.41,461.56,1332.22,28.25,507,328,180,518,11,DOSM Current Population Estimates 2025
+Perak,2023,2540.4,1172.47,800.43,372.04,1213.69,41.22,462,315,146,478,16,DOSM population_state (data.gov.my)
+Perlis,2025,297.0,238.62,171.48,67.14,197.78,-40.84,803,577,226,666,-138,DOSM Current Population Estimates 2026
+Perlis,2024,296.8,241.95,162.42,79.53,174.32,-67.63,815,547,268,587,-228,DOSM Current Population Estimates 2025
+Perlis,2023,292.7,226.12,162.93,63.19,140.54,-85.58,773,557,216,480,-292,DOSM population_state (data.gov.my)
+Pulau Pinang,2025,1804.3,935.93,728.05,207.88,1259.98,324.05,519,404,115,698,180,DOSM Current Population Estimates 2026
+Pulau Pinang,2024,1800.5,1070.05,719.56,350.49,810.46,-259.59,594,400,195,450,-144,DOSM Current Population Estimates 2025
+Pulau Pinang,2023,1771.6,1014.69,711.76,302.93,592.96,-421.73,573,402,171,335,-238,DOSM population_state (data.gov.my)
+Sabah,2024,3742.0,6797.62,5371.18,1426.44,6842.06,44.44,1817,1435,381,1828,12,DOSM Current Population Estimates 2025
+Sabah,2023,3592.8,6307.4,4883.35,1424.05,6973.55,666.15,1756,1359,396,1941,185,DOSM population_state (data.gov.my)
+Sarawak,2024,2517.5,13567.31,4911.71,8655.6,14186.58,619.27,5389,1951,3438,5635,246,DOSM Current Population Estimates 2025
+Sarawak,2023,2509.5,11761.36,4569.87,7191.49,13311.36,1550.0,4687,1821,2866,5304,618,DOSM population_state (data.gov.my)
+Selangor,2025,7408.7,2832.74,1626.35,1206.39,3020.19,187.45,382,220,163,408,25,DOSM Current Population Estimates 2026
+Selangor,2024,7362.7,2757.56,1552.54,1205.02,2867.09,109.53,375,211,164,389,15,DOSM Current Population Estimates 2025
+Selangor,2023,7205.3,2502.29,1403.88,1098.41,2708.83,206.54,347,195,152,376,29,DOSM population_state (data.gov.my)
+Terengganu,2025,1245.8,1619.46,1294.58,324.88,1923.61,304.15,1300,1039,261,1544,244,DOSM Current Population Estimates 2026
+Terengganu,2024,1231.5,1727.77,1290.88,436.89,1933.07,205.3,1403,1048,355,1570,167,DOSM Current Population Estimates 2025
+Terengganu,2023,1209.4,1495.59,1177.97,317.62,1210.29,-285.3,1237,974,263,1001,-236,DOSM population_state (data.gov.my)
+Johor,2022,4028.3,1822.62,1087.06,735.56,1630.64,-191.98,452,270,183,405,-48,DOSM population_state (data.gov.my)
+Kedah,2022,2163.1,781.08,607.54,173.54,596.17,-184.91,361,281,80,276,-85,DOSM population_state (data.gov.my)
+Kelantan,2022,1830.6,1026.17,818.81,207.36,983.42,-42.75,561,447,113,537,-23,DOSM population_state (data.gov.my)
+Pahang,2022,1614.3,1188.38,1001.01,187.37,1288.03,99.65,736,620,116,798,62,DOSM population_state (data.gov.my)
+Perak,2022,2514.4,1046.75,779.42,267.33,1093.75,47.0,416,310,106,435,19,DOSM population_state (data.gov.my)
+Perlis,2022,289.8,214.3,156.2,58.1,152.0,-62.3,739,539,200,524,-215,DOSM population_state (data.gov.my)
+Pulau Pinang,2022,1740.9,890.74,665.02,225.72,595.06,-295.68,512,382,130,342,-170,DOSM population_state (data.gov.my)
+Selangor,2022,7050.3,2416.5,1390.89,1025.61,2533.83,117.33,343,197,145,359,17,DOSM population_state (data.gov.my)
+Terengganu,2022,1186.6,2401.1,1354.28,1046.82,1778.53,-622.57,2024,1141,882,1499,-525,DOSM population_state (data.gov.my)
+Johor,2021,4020.0,1777.54,978.17,799.37,1428.14,-349.4,442,243,199,355,-87,DOSM population_state (data.gov.my)
+Johor,2020,4009.7,1634.46,968.64,665.82,1674.29,39.83,408,242,166,418,10,DOSM population_state (data.gov.my)
+Johor,2019,,1669.74,1057.1,612.64,1745.33,75.59,,,,,,none: no Census-2020-based estimate for 2019
+Kedah,2021,2151.7,709.83,569.87,139.96,688.04,-21.79,330,265,65,320,-10,DOSM population_state (data.gov.my)
+Kedah,2020,2131.4,691.13,569.68,121.45,560.66,-130.47,324,267,57,263,-61,DOSM population_state (data.gov.my)
+Kedah,2019,,728.92,559.62,169.3,778.26,49.34,,,,,,none: no Census-2020-based estimate for 2019
+Kelantan,2021,1812.3,834.74,681.87,152.87,773.48,-61.26,461,376,84,427,-34,DOSM population_state (data.gov.my)
+Kelantan,2020,1792.5,900.03,701.55,198.48,746.99,-153.04,502,391,111,417,-85,DOSM population_state (data.gov.my)
+Kelantan,2019,,716.91,579.5,137.41,1025.19,308.28,,,,,,none: no Census-2020-based estimate for 2019
+Melaka,2022,1008.6,446.39,369.08,77.31,452.74,6.35,443,366,77,449,6,DOSM population_state (data.gov.my)
+Melaka,2021,1004.5,427.32,357.62,69.7,458.25,30.93,425,356,69,456,31,DOSM population_state (data.gov.my)
+Melaka,2020,998.4,422.91,355.73,67.18,392.88,-30.03,424,356,67,394,-30,DOSM population_state (data.gov.my)
+Melaka,2019,,423.89,360.8,63.09,419.11,-4.78,,,,,,none: no Census-2020-based estimate for 2019
+Negeri Sembilan,2022,1207.9,515.43,400.52,114.91,521.22,5.79,427,332,95,432,5,DOSM population_state (data.gov.my)
+Negeri Sembilan,2021,1204.2,540.25,395.81,144.44,397.44,-142.81,449,329,120,330,-119,DOSM population_state (data.gov.my)
+Negeri Sembilan,2019,,432.86,328.69,104.17,556.44,123.58,,,,,,none: no Census-2020-based estimate for 2019
+Negeri Sembilan,2020,1200.0,512.6,420.06,92.54,447.88,-64.72,427,350,77,373,-54,DOSM population_state (data.gov.my)
+Pahang,2021,1601.5,931.11,828.48,102.63,865.99,-65.12,581,517,64,541,-41,DOSM population_state (data.gov.my)
+Pahang,2020,1591.3,679.38,605.14,74.24,850.46,171.08,427,380,47,534,108,DOSM population_state (data.gov.my)
+Pahang,2019,,700.65,634.92,65.73,847.28,146.63,,,,,,none: no Census-2020-based estimate for 2019
+Pulau Pinang,2019,,779.54,546.31,233.23,661.52,-118.02,,,,,,none: no Census-2020-based estimate for 2019
+Pulau Pinang,2021,1740.0,836.48,630.9,205.58,692.24,-144.24,481,363,118,398,-83,DOSM population_state (data.gov.my)
+Pulau Pinang,2020,1740.4,849.39,584.06,265.33,467.28,-382.11,488,336,152,268,-220,DOSM population_state (data.gov.my)
+Perak,2021,2515.8,999.92,656.85,343.07,998.46,-1.46,397,261,136,397,-1,DOSM population_state (data.gov.my)
+Perak,2020,2496.0,1091.88,702.34,389.54,983.53,-108.35,437,281,156,394,-43,DOSM population_state (data.gov.my)
+Perak,2019,,1087.1,729.75,357.35,1094.89,7.79,,,,,,none: no Census-2020-based estimate for 2019
+Perlis,2021,287.6,185.78,137.18,48.6,114.02,-71.76,646,477,169,396,-250,DOSM population_state (data.gov.my)
+Perlis,2020,284.9,175.99,132.69,43.3,113.7,-62.29,618,466,152,399,-219,DOSM population_state (data.gov.my)
+Perlis,2019,,205.88,152.54,53.34,151.29,-54.59,,,,,,none: no Census-2020-based estimate for 2019
+Sabah,2022,3414.9,5481.11,4105.78,1375.33,6960.59,1479.48,1605,1202,403,2038,433,DOSM population_state (data.gov.my)
+Sabah,2021,3412.6,4598.33,3718.41,879.92,5449.98,851.65,1347,1090,258,1597,250,DOSM population_state (data.gov.my)
+Sabah,2020,3418.8,4541.09,3660.96,880.13,3591.35,-949.74,1328,1071,257,1050,-278,DOSM population_state (data.gov.my)
+Sabah,2019,,4020.48,3210.08,810.4,4264.32,243.84,,,,,,none: no Census-2020-based estimate for 2019
+Sarawak,2022,2473.5,10458.74,4196.23,6262.51,11910.11,1451.37,4228,1696,2532,4815,587,DOSM population_state (data.gov.my)
+Sarawak,2021,2465.6,11148.65,5940.17,5208.48,7619.99,-3528.66,4522,2409,2112,3091,-1431,DOSM population_state (data.gov.my)
+Sarawak,2020,2453.7,9877.02,4430.06,5446.96,10646.69,769.67,4025,1805,2220,4339,314,DOSM population_state (data.gov.my)
+Sarawak,2019,,10062.71,3426.15,6636.56,7266.31,-2796.4,,,,,,none: no Census-2020-based estimate for 2019
+Selangor,2019,,2538.28,1225.77,1312.51,2320.17,-218.11,,,,,,none: no Census-2020-based estimate for 2019
+Selangor,2021,7014.7,2008.26,1160.37,847.89,2284.09,275.83,286,165,121,326,39,DOSM population_state (data.gov.my)
+Selangor,2020,6994.4,2164.43,1216.18,948.25,2257.65,93.22,309,174,136,323,13,DOSM population_state (data.gov.my)
+Terengganu,2021,1170.7,1827.29,1135.35,691.94,1592.72,-234.57,1561,970,591,1360,-200,DOSM population_state (data.gov.my)
+Terengganu,2020,1149.4,1793.27,1187.47,605.8,1633.47,-159.8,1560,1033,527,1421,-139,DOSM population_state (data.gov.my)
+Terengganu,2019,,2072.23,1582.31,489.92,2560.96,488.73,,,,,,none: no Census-2020-based estimate for 2019
