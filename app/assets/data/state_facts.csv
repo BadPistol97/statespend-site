@@ -1,0 +1,30 @@
+state,bar,label,label_state,year,value,unit,matches
+Johor,1,year,,2024,2110.16,rm_mil,finance rev_total
+Johor,2,year,,2025,2676.60,rm_mil,finance rev_total
+Kedah,1,factBarRevenue,,2025,816.60,rm_mil,finance rev_total
+Kedah,2,factBarDebt,,2025,2029.95,rm_mil,balance public_debt
+Kelantan,1,state,Kelantan,2024,72.1,percent,outcomes piped water
+Kelantan,2,state,Sabah,2024,89.2,percent,outcomes piped water
+Kelantan,3,state,Sarawak,2024,92.7,percent,outcomes piped water
+Melaka,1,factBarEndOf,,2023,549.08,rm_mil,balance debt_overdue
+Melaka,2,factBarEndOf,,2024,389.78,rm_mil,balance debt_overdue
+Negeri Sembilan,1,factBarEndOf,,2019,721.28,rm_mil,balance debt_water
+Negeri Sembilan,2,factBarEndOf,,2024,721.28,rm_mil,balance debt_water
+Pahang,1,year,,2020,74.24,rm_mil,finance exp_development
+Pahang,2,year,,2025,270.78,rm_mil,finance exp_development
+Pulau Pinang,1,factBarSurplus,,2025,324.05,rm_mil,finance surplus_deficit
+Pulau Pinang,2,factBarPayment,,2025,200.00,rm_mil,"report only: FY2025 report, para 4.5.3.4"
+Perak,1,year,,2022,47.00,rm_mil,finance surplus_deficit
+Perak,2,year,,2023,41.22,rm_mil,finance surplus_deficit
+Perak,3,year,,2024,28.25,rm_mil,finance surplus_deficit
+Perak,4,year,,2025,39.18,rm_mil,finance surplus_deficit
+Perlis,1,factBarOwn,,2025,65.88,rm_mil,finance rev_tax + rev_nontax
+Perlis,2,factBarOther,,2025,131.90,rm_mil,finance rev_nonrevenue_receipts
+Sabah,1,year,,2020,3591.35,rm_mil,finance rev_total
+Sabah,2,year,,2024,6842.06,rm_mil,finance rev_total
+Sarawak,1,state,Sarawak,2024,8655.60,rm_mil,finance exp_development
+Sarawak,2,factBar12States,,2024,5707.14,rm_mil,"finance exp_development, sum of the other 12 states"
+Selangor,1,state,Selangor,2024,375,rm_per_person,per_capita exp_per_capita
+Selangor,2,factBarNext,Kedah,2024,439,rm_per_person,per_capita exp_per_capita
+Terengganu,1,factBarFund,,2025,1372.00,rm_mil,"report only: FY2025 report, para 4.5.3.5 (DKKP, printed as RM1.372 billion)"
+Terengganu,2,factBarRest,,2025,551.61,rm_mil,finance rev_total minus the DKKP row
